@@ -1,5 +1,5 @@
 /*
- * effects.h - WS2812 effects (M1..M6) behind WS2812_main()
+ * effects.h - WS2812 effects (M1..M7) behind WS2812_main()
  */
 #ifndef __EFFECTS_H
 #define __EFFECTS_H

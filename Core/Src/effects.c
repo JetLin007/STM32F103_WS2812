@@ -343,6 +343,159 @@ static void WS2812_DIS_6(void)
     }
 }
 
+/* ==========================================================================
+ * Effect 7: yellow gold coin with a CNY "¥" mark
+ *
+ * Same verified 217-LED disc geometry as Effect 6. The whole disc is the
+ * coin: ring 8 is the bright raised rim, ring 7 a slightly darker rim shade,
+ * rings 1..6 the gold field, and a thin polished pale-gold "¥" stamped in
+ * the middle (25 LEDs). A warm specular arc sweeps around the outer half
+ * while the whole coin breathes gently, like light sliding over metal.
+ * Colours pass through the same gamma-2 envelope as M6 to limit current.
+ *
+ * The ¥ strokes are distance tests against five short segments, fitted in a
+ * PC simulation to the discrete ring grid (stroke half-width ~0.072 norm ≈
+ * one LED pitch). If a future panel batch is rotated/mirrored, only the
+ * shared HEART_PHASE_DEG / mirror flags above need changing.
+ * ========================================================================== */
+#define COIN_STEPS          64u  /* frames per breath/sweep period */
+#define COIN_FRAME_MS       50u  /* 64 * 50 ms = 3.2 s period */
+#define COIN_R_RIM_OUT      0.99f /* rr >= -> ring 8 bright rim */
+#define COIN_R_RIM_IN       0.86f /* rr >= -> ring 7 inner rim */
+#define COIN_STROKE_HW      0.072f
+#define COIN_BAR_HH         0.055f
+#define COIN_SWEEP_SIGMA    0.16f
+#define COIN_BREATH_CENTER  177.0f
+#define COIN_BREATH_AMP     28.0f  /* glow 149..205 of 255 */
+
+static float coin_seg_dist(float px, float py,
+                           float ax, float ay, float bx, float by)
+{
+    float vx = bx - ax;
+    float vy = by - ay;
+    float wx = px - ax;
+    float wy = py - ay;
+    float len2 = vx * vx + vy * vy;
+    float t = (wx * vx + wy * vy) / len2;
+    float dx, dy;
+
+    if (t < 0.0f) {
+        t = 0.0f;
+    } else if (t > 1.0f) {
+        t = 1.0f;
+    }
+
+    dx = px - (ax + t * vx);
+    dy = py - (ay + t * vy);
+    return sqrtf(dx * dx + dy * dy);
+}
+
+static uint8_t coin_is_yen(float x, float y)
+{
+    /* vertical stem */
+    if (coin_seg_dist(x, y, 0.0f, -0.66f, 0.0f,  0.12f) <= COIN_STROKE_HW) {
+        return 1u;
+    }
+    /* two upper arms of the Y */
+    if (coin_seg_dist(x, y, 0.0f,  0.08f, -0.30f, 0.60f) <= COIN_STROKE_HW) {
+        return 1u;
+    }
+    if (coin_seg_dist(x, y, 0.0f,  0.08f,  0.30f, 0.60f) <= COIN_STROKE_HW) {
+        return 1u;
+    }
+    /* the two CNY horizontal bars */
+    if (coin_seg_dist(x, y, -0.30f,  0.05f, 0.30f,  0.05f) <= COIN_BAR_HH) {
+        return 1u;
+    }
+    if (coin_seg_dist(x, y, -0.30f, -0.15f, 0.30f, -0.15f) <= COIN_BAR_HH) {
+        return 1u;
+    }
+    return 0u;
+}
+
+/* Effect 7: breathing gold coin, pale ¥ mark, rotating warm glint. */
+static void WS2812_DIS_7(void)
+{
+    static uint8_t step = 0u;
+    const float pi = 3.14159265358979f;
+    float phase = (2.0f * pi * (float)step) / (float)COIN_STEPS;
+    uint8_t glow = (uint8_t)(COIN_BREATH_CENTER
+                             + COIN_BREATH_AMP * sinf(phase) + 0.5f);
+    uint16_t i;
+
+    if (s_heart_geom_ready == 0u) {
+        heart_build_geometry();
+    }
+
+    for (i = 0u; i < WS2812_LED_NUM; i++) {
+        float x = s_heart_x[i];
+        float y = s_heart_y[i];
+        float rr = sqrtf(x * x + y * y);
+        uint8_t br, bg, bb;
+        int32_t vr, vg, vb;
+        float theta, d, along, perp, band, sm;
+
+        if (rr >= COIN_R_RIM_OUT) {
+            br = 255u; bg = 209u; bb = 92u;        /* bright outer rim */
+        } else if (rr >= COIN_R_RIM_IN) {
+            br = 236u; bg = 176u; bb = 44u;        /* darker inner rim */
+        } else if (coin_is_yen(x, y) != 0u) {
+            br = 255u; bg = 238u; bb = 180u;       /* polished pale gold ¥ */
+        } else {
+            br = 214u; bg = 148u; bb = 22u;        /* gold field */
+        }
+
+        /* breathing brightness envelope (linear, gamma applied below) */
+        vr = ((int32_t)br * glow) / 255;
+        vg = ((int32_t)bg * glow) / 255;
+        vb = ((int32_t)bb * glow) / 255;
+
+        /* Rotating specular arc: distance of the LED from the sweep ray,
+         * gated to the outer half so the centre/mark never washes out and
+         * the opposite direction of the line does not light a second arc. */
+        theta = atan2f(x, y);   /* 0 rad = 12 o'clock, positive clockwise */
+        d = theta - phase;
+        while (d > pi) {
+            d -= 2.0f * pi;
+        }
+        while (d < -pi) {
+            d += 2.0f * pi;
+        }
+        along = rr * cosf(d);
+        perp  = rr * sinf(d);
+        band  = expf(-(perp * perp)
+                     / (2.0f * COIN_SWEEP_SIGMA * COIN_SWEEP_SIGMA));
+        sm = (along - 0.35f) / 0.25f;
+        if (sm < 0.0f) {
+            sm = 0.0f;
+        } else if (sm > 1.0f) {
+            sm = 1.0f;
+        }
+        band *= sm;
+
+        vr += (int32_t)(band * 120.0f);
+        vg += (int32_t)(band * 110.0f);
+        vb += (int32_t)(band *  80.0f);
+        if (vr > 255) { vr = 255; }
+        if (vg > 255) { vg = 255; }
+        if (vb > 255) { vb = 255; }
+
+        /* gamma-2 keeps perceived gradient while capping average current */
+        WS2812_SetPixel(i,
+                        (uint8_t)((vr * vr) / 255),
+                        (uint8_t)((vg * vg) / 255),
+                        (uint8_t)((vb * vb) / 255));
+    }
+
+    WS2812_Show();
+    HAL_Delay(COIN_FRAME_MS);
+
+    step++;
+    if (step >= COIN_STEPS) {
+        step = 0u;
+    }
+}
+
 void WS2812_main(void)
 {
     switch (WS2812_menu) {
@@ -363,6 +516,9 @@ void WS2812_main(void)
             break;
         case 5:
             WS2812_DIS_6();
+            break;
+        case 6:
+            WS2812_DIS_7();
             break;
         default:
             WS2812_menu = 0;

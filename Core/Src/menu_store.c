@@ -4,7 +4,7 @@
  * Stored layout (half-word programming on STM32F1):
  *   0x0800FC00: '1','2'  (half-word 0x3231)
  *   0x0800FC02: '3','4'  (half-word 0x3433)
- *   0x0800FC04: menu number (0..WS2812_MENU_LEN-1, currently 0..5)
+ *   0x0800FC04: menu number (0..WS2812_MENU_LEN-1, currently 0..6)
  */
 #include "menu_store.h"
 #include "key.h"

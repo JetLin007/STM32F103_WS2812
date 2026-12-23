@@ -11,7 +11,7 @@ extern "C" {
 
 #include <stdint.h>
 
-#define WS2812_MENU_LEN 6u
+#define WS2812_MENU_LEN 7u
 
 extern uint8_t WS2812_menu;
 

@@ -40,7 +40,8 @@ static const char *const s_effect_names[WS2812_MENU_LEN] = {
     "M3 green flowing window",
     "M4 blue breathing",
     "M5 red/blue converge",
-    "M6 beating heart"
+    "M6 beating heart",
+    "M7 gold coin with CNY mark"
 };
 
 void SystemClock_Config(void);
