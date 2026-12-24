@@ -2,7 +2,13 @@
  * main.h - WS2812 controller port: STM32F103C8T6 + HAL
  *
  * Pin map for the 正点原子 M48Z-M3 STM32F103C8T6 board (change + rebuild):
- *   PA6  -> WS2812 DIN   (TIM3_CH1 PWM + DMA1 Channel6; fully independent pin)
+ *   PA6  -> WS2812 DIN panel 1 (TIM3_CH1 PWM + DMA1 Channel6)
+ *   PA7  -> WS2812 DIN panel 2 (TIM1_CH1N PWM + DMA1 Channel2; mirrors the
+ *                               exact same framebuffer stream as PA6.
+ *                               PA7/TIM3_CH2 itself has no DMA request on
+ *                               STM32F103, so the TIM1 complementary output
+ *                               path is used; TIM1 partial remap maps
+ *                               CH1N to PA7 (default CH1N is on PB13))
  *   PB0  -> K1 button    (external button to GND, internal pull-up; orig P36)
  *   PB1  -> K2 button    (external button to GND, internal pull-up; orig P37)
  *   PA8  -> onboard LED0 heartbeat (500 ms toggle)
@@ -21,6 +27,10 @@ extern "C" {
 
 #define WS2812_DIN_Pin        GPIO_PIN_6
 #define WS2812_DIN_GPIO_Port  GPIOA
+
+/* Second identical panel mirrored on TIM1_CH1N (PA7) / DMA1 Channel2. */
+#define WS2812_DIN2_Pin       GPIO_PIN_7
+#define WS2812_DIN2_GPIO_Port GPIOA
 
 #define KEY1_Pin              GPIO_PIN_0
 #define KEY1_GPIO_Port        GPIOB

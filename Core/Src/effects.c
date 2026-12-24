@@ -344,37 +344,18 @@ static void WS2812_DIS_6(void)
 }
 
 /* ==========================================================================
- * Effect 7: yellow gold coin with a CNY "¥" mark
- *
- * Same verified 217-LED disc geometry as Effect 6. The whole disc is the
- * coin: ring 8 is the bright raised rim, ring 7 a slightly darker rim shade,
- * rings 1..6 the gold field, and a bold polished pale-gold "¥" stamped in
- * the middle (41 LEDs). A soft warm glint drifts slowly around the outer
- * half while the whole coin breathes gently, like light sliding over metal;
- * the glint is deliberately dim so the ¥ stays the focal point.
- * Colours pass through the same gamma-2 envelope as M6 to limit current.
+ * Effect 7: breathing CNY "¥" mark on the 217-LED disc
  *
  * The ¥ strokes are distance tests against five short segments, fitted in a
  * PC simulation to the discrete ring grid (stroke half-width ~0.088 norm ≈
- * 1.2 LED pitch). All mark LEDs stay at rr < 0.86 so the rim classification
- * below never steals them. If a future panel batch is rotated/mirrored, only
- * the shared HEART_PHASE_DEG / mirror flags above need changing.
+ * 1.2 LED pitch), plus a hand-tuned index table (yen_extra_idx[]) for dots
+ * the user added on annotated previews. A second index table
+ * (yen_off_idx[]) lists user-circled dots that are forced dark. Every visible
+ * mark LED shares one gamma-2 raised-cosine breathing envelope; the rest of
+ * the disc stays dark.
  * ========================================================================== */
-#define COIN_STEPS          64u  /* frames per breath period */
-#define COIN_SWEEP_STEPS    128u /* frames per glint revolution (slow) */
-#define COIN_FRAME_MS       50u  /* breath 3.2 s, glint 128*50 = 6.4 s */
-#define COIN_R_RIM_OUT      0.99f /* rr >= -> ring 8 bright rim */
-#define COIN_R_RIM_IN       0.86f /* rr >= -> ring 7 inner rim */
 #define COIN_STROKE_HW      0.088f
 #define COIN_BAR_HH         0.068f
-#define COIN_SWEEP_SIGMA    0.13f
-#define COIN_SWEEP_GATE0    0.45f /* along-ray radius where glint fades in */
-#define COIN_SWEEP_GATE_W   0.25f
-#define COIN_SWEEP_ADD_R    42    /* pre-gamma additive glint strength */
-#define COIN_SWEEP_ADD_G    38
-#define COIN_SWEEP_ADD_B    24
-#define COIN_BREATH_CENTER  177.0f
-#define COIN_BREATH_AMP     28.0f  /* glow 149..205 of 255 */
 
 static float coin_seg_dist(float px, float py,
                            float ax, float ay, float bx, float by)
@@ -404,11 +385,14 @@ static uint8_t coin_is_yen(float x, float y)
     if (coin_seg_dist(x, y, 0.0f, -0.80f, 0.0f,  0.14f) <= COIN_STROKE_HW) {
         return 1u;
     }
-    /* two upper arms of the Y */
-    if (coin_seg_dist(x, y, 0.0f,  0.10f, -0.36f, 0.70f) <= COIN_STROKE_HW) {
+    /* two upper arms of the Y. The outer ends sit on the same ray as the
+     * original (±0.36, 0.70) ends, extended 4/3 to (±0.48, 0.90): on the
+     * 217-grid this adds exactly two LEDs per arm (ring 7 idx 155/162 and
+     * ring 8 idx 201/209) without changing any mid-stroke membership. */
+    if (coin_seg_dist(x, y, 0.0f,  0.10f, -0.48f, 0.90f) <= COIN_STROKE_HW) {
         return 1u;
     }
-    if (coin_seg_dist(x, y, 0.0f,  0.10f,  0.36f, 0.70f) <= COIN_STROKE_HW) {
+    if (coin_seg_dist(x, y, 0.0f,  0.10f,  0.48f, 0.90f) <= COIN_STROKE_HW) {
         return 1u;
     }
     /* the two CNY horizontal bars */
@@ -421,93 +405,104 @@ static uint8_t coin_is_yen(float x, float y)
     return 0u;
 }
 
-/* Effect 7: breathing gold coin, bold pale ¥ mark, slow soft glint. */
+/* Hand-marked extra LEDs from the annotated previews (2026-12-24): inner
+ * parallel dots of the upper arms, the horizontal-bar end caps and the lower
+ * stem flanking pairs. Explicit flash-resident index table = no extra RAM and
+ * an exact grid result. */
+static const uint16_t yen_extra_idx[] = {
+    /* inner parallel dots of the upper arms (annotation #1) */
+    82u, 116u, 156u, 202u,   /* left inner row  */
+    85u, 120u, 161u, 208u,   /* right inner row */
+    /* horizontal bar end caps, one extra per bar side (annotation #2) */
+    49u, 48u,                 /* left: upper bar end / lower bar end  */
+    37u, 38u,                 /* right: upper bar end / lower bar end */
+    /* lower stem flanking pairs marked by the same annotation */
+    25u, 44u,                 /* left outer pair  (ring 3 / ring 4) */
+    22u, 42u                  /* right outer pair (ring 3 / ring 4) */
+};
+
+/* Dots the user circled in the annotated preview (2026-12-24) that must
+ * stay DARK: the two outermost ring-8 tip dots of each upper arm
+ * (201/202 left, 208/209 right) and the four flanking dots around the lower
+ * stem (25/44 left, 22/42 right). Checked before every other membership. */
+static const uint16_t yen_off_idx[] = {
+    201u, 202u, 208u, 209u,
+    25u,  44u,  22u,  42u
+};
+#define YEN_BREATH_STEPS  42u   /* frames per cycle (~2.5 s at ~60 ms) */
+/* Minimum pre-scale level at the trough, so the mark never goes fully dark.
+ * After WS2812_MASTER_BRIGHTNESS (36/255) this is a frame byte of ~5/255. */
+#define YEN_BREATH_FLOOR  40u
+
+/* Effect 7: CNY "¥" mark on a fully dark background. The whole mark breathes
+ * in sync with a soft raised-cosine envelope; the user-circled indices in
+ * yen_off_idx[] are forced dark. Frames are re-sent periodically so both
+ * mirrored panels stay locked. */
 static void WS2812_DIS_7(void)
 {
-    static uint8_t step = 0u;        /* breath phase counter */
-    static uint8_t sw_step = 0u;     /* independent slow glint counter */
-    const float pi = 3.14159265358979f;
-    float phase = (2.0f * pi * (float)step) / (float)COIN_STEPS;
-    float sw_phase = (2.0f * pi * (float)sw_step) / (float)COIN_SWEEP_STEPS;
-    uint8_t glow = (uint8_t)(COIN_BREATH_CENTER
-                             + COIN_BREATH_AMP * sinf(phase) + 0.5f);
+    static uint16_t breath_phase = 0u;
     uint16_t i;
+    uint16_t e;
+    uint8_t  extra;
+    uint8_t  suppressed;
+    uint8_t  breath_v;
+    float    ang;
+    float    env;
 
     if (s_heart_geom_ready == 0u) {
         heart_build_geometry();
     }
 
+    /* One shared envelope for every lit dot: raised cosine 0..1 followed by
+     * gamma-2 so the fade looks like a soft breath rather than a linear ramp,
+     * mapped onto [YEN_BREATH_FLOOR, 255] so the trough stays visibly dim.
+     * WS2812_MASTER_BRIGHTNESS then scales the result in WS2812_SetPixel(). */
+    ang = 6.283185307f * (float)breath_phase / (float)YEN_BREATH_STEPS;
+    env = 0.5f - 0.5f * cosf(ang);
+    breath_v = (uint8_t)((float)YEN_BREATH_FLOOR +
+                         (255.0f - (float)YEN_BREATH_FLOOR) * env * env + 0.5f);
+
     for (i = 0u; i < WS2812_LED_NUM; i++) {
-        float x = s_heart_x[i];
-        float y = s_heart_y[i];
-        float rr = sqrtf(x * x + y * y);
-        uint8_t br, bg, bb;
-        int32_t vr, vg, vb;
-        float theta, d, along, perp, band, sm;
+        suppressed = 0u;
+        for (e = 0u; e < (uint16_t)(sizeof(yen_off_idx) /
+                                    sizeof(yen_off_idx[0])); e++) {
+            if (yen_off_idx[e] == i) {
+                suppressed = 1u;
+                break;
+            }
+        }
 
-        if (rr >= COIN_R_RIM_OUT) {
-            br = 255u; bg = 209u; bb = 92u;        /* bright outer rim */
-        } else if (rr >= COIN_R_RIM_IN) {
-            br = 236u; bg = 176u; bb = 44u;        /* darker inner rim */
-        } else if (coin_is_yen(x, y) != 0u) {
-            br = 255u; bg = 238u; bb = 180u;       /* polished pale gold ¥ */
+        if (suppressed != 0u) {
+            /* User-marked dots never light. */
+            WS2812_SetPixel(i, 0u, 0u, 0u);
+            continue;
+        }
+
+        extra = 0u;
+        for (e = 0u; e < (uint16_t)(sizeof(yen_extra_idx) /
+                                    sizeof(yen_extra_idx[0])); e++) {
+            if (yen_extra_idx[e] == i) {
+                extra = 1u;
+                break;
+            }
+        }
+
+        if ((coin_is_yen(s_heart_x[i], s_heart_y[i]) != 0u) ||
+            (extra != 0u)) {
+            /* Entire visible ¥ breathes with the same yellow level. */
+            WS2812_SetPixel(i, breath_v, breath_v, 0u);
         } else {
-            br = 214u; bg = 148u; bb = 22u;        /* gold field */
+            WS2812_SetPixel(i, 0u, 0u, 0u);
         }
-
-        /* breathing brightness envelope (linear, gamma applied below) */
-        vr = ((int32_t)br * glow) / 255;
-        vg = ((int32_t)bg * glow) / 255;
-        vb = ((int32_t)bb * glow) / 255;
-
-        /* Slow soft glint: distance of the LED from the sweep ray, gated to
-         * the outer half so the centre/¥ never washes out and the opposite
-         * direction of the line does not light a second arc. Additive
-         * strengths are intentionally small (tens, pre-gamma). */
-        theta = atan2f(x, y);   /* 0 rad = 12 o'clock, positive clockwise */
-        d = theta - sw_phase;
-        while (d > pi) {
-            d -= 2.0f * pi;
-        }
-        while (d < -pi) {
-            d += 2.0f * pi;
-        }
-        along = rr * cosf(d);
-        perp  = rr * sinf(d);
-        band  = expf(-(perp * perp)
-                     / (2.0f * COIN_SWEEP_SIGMA * COIN_SWEEP_SIGMA));
-        sm = (along - COIN_SWEEP_GATE0) / COIN_SWEEP_GATE_W;
-        if (sm < 0.0f) {
-            sm = 0.0f;
-        } else if (sm > 1.0f) {
-            sm = 1.0f;
-        }
-        band *= sm;
-
-        vr += (int32_t)(band * (float)COIN_SWEEP_ADD_R);
-        vg += (int32_t)(band * (float)COIN_SWEEP_ADD_G);
-        vb += (int32_t)(band * (float)COIN_SWEEP_ADD_B);
-        if (vr > 255) { vr = 255; }
-        if (vg > 255) { vg = 255; }
-        if (vb > 255) { vb = 255; }
-
-        /* gamma-2 keeps perceived gradient while capping average current */
-        WS2812_SetPixel(i,
-                        (uint8_t)((vr * vr) / 255),
-                        (uint8_t)((vg * vg) / 255),
-                        (uint8_t)((vb * vb) / 255));
     }
 
     WS2812_Show();
-    HAL_Delay(COIN_FRAME_MS);
+    HAL_Delay(50);
 
-    step++;
-    if (step >= COIN_STEPS) {
-        step = 0u;
-    }
-    sw_step++;
-    if (sw_step >= COIN_SWEEP_STEPS) {
-        sw_step = 0u;
+    /* Single phase advance per frame, at the only exit of the tick. */
+    breath_phase++;
+    if (breath_phase >= YEN_BREATH_STEPS) {
+        breath_phase = 0u;
     }
 }
 

@@ -1,5 +1,10 @@
 /*
- * ws2812.h - WS2812 GRB driver for STM32F103, TIM3_CH1 (PA6) PWM + DMA
+ * ws2812.h - WS2812 GRB driver for STM32F103
+ *            Panel 1: TIM3_CH1 (PA6) PWM + DMA1 Ch6
+ *            Panel 2: TIM1_CH1N (PA7, TIM1 partial remap) PWM + DMA1 Ch2,
+ *                     same buffer mirrored
+ *            (PA7/TIM3_CH2 has no DMA request channel on STM32F103;
+ *             without the partial remap TIM1_CH1N stays on PB13)
  *
  * Timing @72 MHz timer clock, PSC = 0, ARR = 89 -> 90 counts = 1.25 us/bit:
  *   code 0 high time: CCR = 30 -> 0.42 us
@@ -28,6 +33,13 @@ extern "C" {
 #define WS2812_T0H_CCR        30u
 #define WS2812_T1H_CCR        60u
 #define WS2812_RESET_SLOTS    50u
+
+/* Global linear brightness applied in WS2812_SetPixel() to every effect and
+ * BOTH panels: 255 = untouched. Human perception is ~gamma 2.2, so even 128
+ * (50% duty) still looks bright; 36 (~14% duty) is a soft indoor level.
+ * Adjust to taste. M6/M7 already use gamma-2 envelopes, so this final scale
+ * preserves hue. */
+#define WS2812_MASTER_BRIGHTNESS  36u
 
 void WS2812_Init(TIM_HandleTypeDef *htim, uint32_t channel);
 

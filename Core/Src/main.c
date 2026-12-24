@@ -4,7 +4,8 @@
  * Clock: HSE 8 MHz x PLL9 = 72 MHz; APB1 = 36 MHz, APB2 = 72 MHz;
  *        USB clock = PLL / 1.5 = 48 MHz.
  * Peripherals (正点原子 M48Z-M3 STM32F103 board):
- *   TIM3_CH1 (PA6) 800 kHz PWM + DMA1 Channel6 -> WS2812 DIN
+ *   TIM3_CH1 (PA6) 800 kHz PWM + DMA1 Channel6 -> WS2812 DIN panel 1
+ *   TIM1_CH1N (PA7 via partial remap) same waveform + DMA1 Channel2 -> panel 2
  *   USB FS (PA11 DM / PA12 DP) -> CDC virtual COM, command line
  *   USART1 (PA9 TX / PA10 RX) 115200 8N1 -> same command line (USB-TTL)
  *   PB0/PB1 input pull-up -> optional external K1/K2 (active low)
@@ -41,7 +42,7 @@ static const char *const s_effect_names[WS2812_MENU_LEN] = {
     "M4 blue breathing",
     "M5 red/blue converge",
     "M6 beating heart",
-    "M7 gold coin with CNY mark"
+    "M7 breathing CNY yen mark (marked dots off)"
 };
 
 void SystemClock_Config(void);

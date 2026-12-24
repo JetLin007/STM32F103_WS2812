@@ -49,7 +49,7 @@ E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o: \
  Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_usb.h \
  Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pcd_ex.h \
  Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_hcd.h \
- Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_mmc.h
+ Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_mmc.h Core/Inc/main.h
 Core/Inc/ws2812.h:
 Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:
 Core/Inc/stm32f1xx_hal_conf.h:
@@ -103,3 +103,4 @@ Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_ll_usb.h:
 Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pcd_ex.h:
 Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_hcd.h:
 Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_mmc.h:
+Core/Inc/main.h:
