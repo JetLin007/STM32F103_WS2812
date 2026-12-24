@@ -13,6 +13,14 @@
 #include "main.h"
 #include <math.h>
 
+/*
+ * Legacy C51 effects encode colors at level 10. WS2812_SetPixel() applies the
+ * global WS2812_MASTER_BRIGHTNESS dimming, so a raw 10 truncates to 0
+ * (10*25/255 = 0). Encode 102 so the wire level is exactly the original 10:
+ * 102 * WS2812_MASTER_BRIGHTNESS / 255 = 10 for MASTER_BRIGHTNESS = 25.
+ */
+#define EFFECT_LEGACY_LV 102u
+
 /* Effect 1: all LEDs share one of 7 basic colors, 1 s per color. */
 static void WS2812_DIS_1(void)
 {
@@ -20,9 +28,9 @@ static void WS2812_DIS_1(void)
     uint8_t r, g, b;
     uint16_t i;
 
-    if (j & 0x01u) { r = 10; } else { r = 0; }  /* bit0 -> R */
-    if (j & 0x02u) { g = 10; } else { g = 0; }  /* bit1 -> G */
-    if (j & 0x04u) { b = 10; } else { b = 0; }  /* bit2 -> B */
+    if (j & 0x01u) { r = (uint8_t)EFFECT_LEGACY_LV; } else { r = 0; }  /* bit0 -> R */
+    if (j & 0x02u) { g = (uint8_t)EFFECT_LEGACY_LV; } else { g = 0; }  /* bit1 -> G */
+    if (j & 0x04u) { b = (uint8_t)EFFECT_LEGACY_LV; } else { b = 0; }  /* bit2 -> B */
 
     j %= 7u;
     j++;
@@ -45,7 +53,7 @@ static void WS2812_DIS_2(void)
 
     for (i = 0; i < WS2812_LED_NUM; i++) {
         if (i < j) {
-            WS2812_SetPixel(i, 10, 0, 0);
+            WS2812_SetPixel(i, (uint8_t)EFFECT_LEGACY_LV, 0, 0);
         } else {
             WS2812_SetPixel(i, 0, 0, 0);
         }
@@ -65,7 +73,7 @@ static void WS2812_DIS_3(void)
 
     for (i = 0; i < WS2812_LED_NUM; i++) {
         if ((i > j) && (i < (uint16_t)(j + 10u))) {
-            WS2812_SetPixel(i, 0, 10, 0);
+            WS2812_SetPixel(i, 0, (uint8_t)EFFECT_LEGACY_LV, 0);
         } else {
             WS2812_SetPixel(i, 0, 0, 0);
         }
@@ -83,10 +91,12 @@ static void WS2812_DIS_4(void)
 
     j %= 100u;
 
+    /* Map the legacy 0..50 envelope up to EFFECT_LEGACY_LV so the breath
+       stays visible after global dimming (peak wire level is 10). */
     if (j < 50u) {
-        blue = j;
+        blue = (uint8_t)(((uint16_t)j * EFFECT_LEGACY_LV) / 50u);
     } else {
-        blue = (uint8_t)(100u - j);
+        blue = (uint8_t)(((uint16_t)(100u - j) * EFFECT_LEGACY_LV) / 50u);
     }
     j++;
 
@@ -108,9 +118,9 @@ static void WS2812_DIS_5(void)
 
     for (i = 0; i < WS2812_LED_NUM; i++) {
         if (i < j) {
-            WS2812_SetPixel(i, 10, 0, 0);
+            WS2812_SetPixel(i, (uint8_t)EFFECT_LEGACY_LV, 0, 0);
         } else if (i > (uint16_t)(WS2812_LED_NUM - j)) {
-            WS2812_SetPixel(i, 0, 0, 10);
+            WS2812_SetPixel(i, 0, 0, (uint8_t)EFFECT_LEGACY_LV);
         } else {
             WS2812_SetPixel(i, 0, 0, 0);
         }
@@ -433,31 +443,21 @@ static const uint16_t yen_off_idx[] = {
     25u,  44u,  22u,  42u,
     14u,  18u
 };
-#define YEN_BREATH_STEPS  42u   /* frames per cycle (~2.5 s at ~60 ms) */
-/* Minimum pre-scale level at the trough, so the mark never goes fully dark.
- * After WS2812_MASTER_BRIGHTNESS (25/255) this is a frame byte of ~3/255. */
-#define YEN_BREATH_FLOOR  40u
+/* Constant pre-scale yellow level of the static mark. 102 *
+ * WS2812_MASTER_BRIGHTNESS (25) / 255 = wire level 10: the same stable yellow
+ * as the M1 all-on phase checked on hardware. Raise toward 255 for the old
+ * breathing peak brightness (wire level 25). */
+#define YEN_FIXED_LEVEL  102u
 
-/* Render one breath phase of the CNY "¥" mark into the framebuffer. Every
- * visible mark LED shares one gamma-2 raised-cosine envelope; the dots in
- * yen_off_idx[] are forced dark. WS2812_MASTER_BRIGHTNESS scales the result. */
-static void yen_render_frame(uint16_t breath_phase)
+/* Render the static CNY "¥" mark into the framebuffer. Every visible mark LED
+ * shares one constant yellow level; the dots in yen_off_idx[] are forced dark.
+ * WS2812_MASTER_BRIGHTNESS scales the result. */
+static void yen_render_static(void)
 {
     uint16_t i;
     uint16_t e;
     uint8_t  extra;
     uint8_t  suppressed;
-    uint8_t  breath_v;
-    float    ang;
-    float    env;
-
-    /* One shared envelope for every lit dot: raised cosine 0..1 followed by
-     * gamma-2 so the fade looks like a soft breath rather than a linear ramp,
-     * mapped onto [YEN_BREATH_FLOOR, 255] so the trough stays visibly dim. */
-    ang = 6.283185307f * (float)breath_phase / (float)YEN_BREATH_STEPS;
-    env = 0.5f - 0.5f * cosf(ang);
-    breath_v = (uint8_t)((float)YEN_BREATH_FLOOR +
-                         (255.0f - (float)YEN_BREATH_FLOOR) * env * env + 0.5f);
 
     for (i = 0u; i < WS2812_LED_NUM; i++) {
         suppressed = 0u;
@@ -486,39 +486,41 @@ static void yen_render_frame(uint16_t breath_phase)
 
         if ((coin_is_yen(s_heart_x[i], s_heart_y[i]) != 0u) ||
             (extra != 0u)) {
-            /* Entire visible ¥ breathes with the same yellow level. */
-            WS2812_SetPixel(i, breath_v, breath_v, 0u);
+            /* Entire visible ¥ is held at one constant yellow level. */
+            WS2812_SetPixel(i, (uint8_t)YEN_FIXED_LEVEL,
+                              (uint8_t)YEN_FIXED_LEVEL, 0u);
         } else {
             WS2812_SetPixel(i, 0u, 0u, 0u);
         }
     }
 }
 
-/* Effect 7: breathing CNY "¥" mark, mirrored on both panels. One frame is
- * rendered and sent per breath step (~60 ms); the LEDs hold that latched
- * frame until the next send. Do NOT continuously re-send the same frame:
- * every extra transmission is another chance for a marginal physical link
- * (3.3 V data level / ground bounce at peak current) to latch a wrong color. */
-static void WS2812_DIS_7(void)
+/* Effect 7: static CNY "¥" mark, mirrored on both panels. The frame is
+ * rendered and sent exactly once each time M7 is entered; the WS2812 LEDs
+ * hold that latched frame by themselves, so idle calls only pace the
+ * scheduler. Do NOT periodically re-send the same frame: every extra
+ * transmission is another chance for a marginal physical link (3.3 V data
+ * level / ground bounce at peak current) to latch a wrong color. */
+static void WS2812_DIS_7(uint8_t enter)
 {
-    static uint16_t breath_phase = 0u;
-
     if (s_heart_geom_ready == 0u) {
         heart_build_geometry();
     }
 
-    yen_render_frame(breath_phase);
-    WS2812_Show();
-    HAL_Delay(50);
-
-    breath_phase++;
-    if (breath_phase >= YEN_BREATH_STEPS) {
-        breath_phase = 0u;
+    if (enter != 0u) {
+        yen_render_static();
+        WS2812_Show();
+    } else {
+        HAL_Delay(50);
     }
 }
 
 void WS2812_main(void)
 {
+    /* Detect a mode entry so M7 can send its static frame only once. */
+    static uint8_t s_last_menu = 0xFFu;
+    uint8_t enter = (WS2812_menu != s_last_menu) ? 1u : 0u;
+
     switch (WS2812_menu) {
         case 0:
             WS2812_DIS_1();
@@ -539,10 +541,12 @@ void WS2812_main(void)
             WS2812_DIS_6();
             break;
         case 6:
-            WS2812_DIS_7();
+            WS2812_DIS_7(enter);
             break;
         default:
             WS2812_menu = 0;
             break;
     }
+
+    s_last_menu = WS2812_menu;
 }
