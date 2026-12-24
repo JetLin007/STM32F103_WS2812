@@ -6,10 +6,17 @@
  *            (PA7/TIM3_CH2 has no DMA request channel on STM32F103;
  *             without the partial remap TIM1_CH1N stays on PB13)
  *
- * Timing @72 MHz timer clock, PSC = 0, ARR = 89 -> 90 counts = 1.25 us/bit:
- *   code 0 high time: CCR = 30 -> 0.42 us
- *   code 1 high time: CCR = 60 -> 0.83 us
- *   latch/reset:      50 extra 0-slots = 62.5 us low
+ * Timing @72 MHz timer clock, PSC = 0, ARR = 89 -> 90 counts = 1.25 us/bit.
+ * Values below follow the BQ-1209GRB (integrated HK13S-family IC) datasheet
+ * switching table, whose tested limits are:
+ *   T  bit period 1.2..20 us; T0H 0.2/0.3/0.4 us; T0L 0.8/0.9/20 us;
+ *   T1H 0.7/0.9/1.0 us;      T1L 0.2/0.3/20 us;  Trst low >= 200 us.
+ * We target the typical column (tick = 13.89 ns):
+ *   code 0: CCR = 22 -> T0H 0.306 us, T0L 0.944 us
+ *   code 1: CCR = 65 -> T1H 0.903 us, T1L 0.347 us
+ *   reset:  200 zero slots x 1.25 us = 250 us low (>= 200 us, +25% margin)
+ * (The earlier CCR=30 gave T0H=0.417 us, OVER the datasheet 0.4 us max, and
+ *  50 slots gave only 62.5 us reset, under the 200 us specified minimum.)
  */
 #ifndef __WS2812_H
 #define __WS2812_H
@@ -30,16 +37,18 @@ extern "C" {
 #define WS2812_LED_NUM        217u
 
 #define WS2812_TIM_PERIOD     89u
-#define WS2812_T0H_CCR        30u
-#define WS2812_T1H_CCR        60u
-#define WS2812_RESET_SLOTS    50u
+#define WS2812_T0H_CCR        22u   /* 0.306 us, datasheet typ 0.3 us        */
+#define WS2812_T1H_CCR        65u   /* 0.903 us, datasheet typ 0.9 us        */
+#define WS2812_RESET_SLOTS    200u  /* 250 us low, datasheet Trst >= 200 us  */
 
 /* Global linear brightness applied in WS2812_SetPixel() to every effect and
  * BOTH panels: 255 = untouched. Human perception is ~gamma 2.2, so even 128
- * (50% duty) still looks bright; 36 (~14% duty) is a soft indoor level.
+ * (50% duty) still looks bright; 25 (~10% duty) is a soft indoor level.
  * Adjust to taste. M6/M7 already use gamma-2 envelopes, so this final scale
- * preserves hue. */
-#define WS2812_MASTER_BRIGHTNESS  36u
+ * preserves hue.
+ * History: 36 -> 25, another ~30% lower peak (36*0.7 = 25.2), to reduce the
+ * peak-current ground bounce that caused pink glitches at max breath. */
+#define WS2812_MASTER_BRIGHTNESS  25u
 
 void WS2812_Init(TIM_HandleTypeDef *htim, uint32_t channel);
 

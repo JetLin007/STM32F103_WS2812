@@ -423,24 +423,26 @@ static const uint16_t yen_extra_idx[] = {
 
 /* Dots the user circled in the annotated preview (2026-12-24) that must
  * stay DARK: the two outermost ring-8 tip dots of each upper arm
- * (201/202 left, 208/209 right) and the four flanking dots around the lower
- * stem (25/44 left, 22/42 right). Checked before every other membership. */
+ * (201/202 left, 208/209 right), the four flanking dots around the lower
+ * stem (25/44 left, 22/42 right), and the two ring-2 dots sitting just above
+ * the outer ends of the upper horizontal bar (14 left / 18 right, the two
+ * dots marked with white strokes in the 2026-12-24 preview). Checked before
+ * every other membership. */
 static const uint16_t yen_off_idx[] = {
     201u, 202u, 208u, 209u,
-    25u,  44u,  22u,  42u
+    25u,  44u,  22u,  42u,
+    14u,  18u
 };
 #define YEN_BREATH_STEPS  42u   /* frames per cycle (~2.5 s at ~60 ms) */
 /* Minimum pre-scale level at the trough, so the mark never goes fully dark.
- * After WS2812_MASTER_BRIGHTNESS (36/255) this is a frame byte of ~5/255. */
+ * After WS2812_MASTER_BRIGHTNESS (25/255) this is a frame byte of ~3/255. */
 #define YEN_BREATH_FLOOR  40u
 
-/* Effect 7: CNY "¥" mark on a fully dark background. The whole mark breathes
- * in sync with a soft raised-cosine envelope; the user-circled indices in
- * yen_off_idx[] are forced dark. Frames are re-sent periodically so both
- * mirrored panels stay locked. */
-static void WS2812_DIS_7(void)
+/* Render one breath phase of the CNY "¥" mark into the framebuffer. Every
+ * visible mark LED shares one gamma-2 raised-cosine envelope; the dots in
+ * yen_off_idx[] are forced dark. WS2812_MASTER_BRIGHTNESS scales the result. */
+static void yen_render_frame(uint16_t breath_phase)
 {
-    static uint16_t breath_phase = 0u;
     uint16_t i;
     uint16_t e;
     uint8_t  extra;
@@ -449,14 +451,9 @@ static void WS2812_DIS_7(void)
     float    ang;
     float    env;
 
-    if (s_heart_geom_ready == 0u) {
-        heart_build_geometry();
-    }
-
     /* One shared envelope for every lit dot: raised cosine 0..1 followed by
      * gamma-2 so the fade looks like a soft breath rather than a linear ramp,
-     * mapped onto [YEN_BREATH_FLOOR, 255] so the trough stays visibly dim.
-     * WS2812_MASTER_BRIGHTNESS then scales the result in WS2812_SetPixel(). */
+     * mapped onto [YEN_BREATH_FLOOR, 255] so the trough stays visibly dim. */
     ang = 6.283185307f * (float)breath_phase / (float)YEN_BREATH_STEPS;
     env = 0.5f - 0.5f * cosf(ang);
     breath_v = (uint8_t)((float)YEN_BREATH_FLOOR +
@@ -495,11 +492,25 @@ static void WS2812_DIS_7(void)
             WS2812_SetPixel(i, 0u, 0u, 0u);
         }
     }
+}
 
+/* Effect 7: breathing CNY "¥" mark, mirrored on both panels. One frame is
+ * rendered and sent per breath step (~60 ms); the LEDs hold that latched
+ * frame until the next send. Do NOT continuously re-send the same frame:
+ * every extra transmission is another chance for a marginal physical link
+ * (3.3 V data level / ground bounce at peak current) to latch a wrong color. */
+static void WS2812_DIS_7(void)
+{
+    static uint16_t breath_phase = 0u;
+
+    if (s_heart_geom_ready == 0u) {
+        heart_build_geometry();
+    }
+
+    yen_render_frame(breath_phase);
     WS2812_Show();
     HAL_Delay(50);
 
-    /* Single phase advance per frame, at the only exit of the tick. */
     breath_phase++;
     if (breath_phase >= YEN_BREATH_STEPS) {
         breath_phase = 0u;

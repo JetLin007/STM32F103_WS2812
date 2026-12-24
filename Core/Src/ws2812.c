@@ -65,6 +65,8 @@ static void ws2812_mirror_init(void)
 
     gpio.Pin   = WS2812_DIN2_Pin;       /* PA7 = TIM1_CH1N after remap */
     gpio.Mode  = GPIO_MODE_AF_PP;
+    /* Fast edges are needed: datasheet T0H typ is only 0.30 us. Ringing on
+     * the jumper wire is damped by the external 240 ohm series resistor. */
     gpio.Speed = GPIO_SPEED_FREQ_HIGH;
     HAL_GPIO_Init(WS2812_DIN2_GPIO_Port, &gpio);
 
@@ -149,7 +151,7 @@ void WS2812_Show(void)
         }
     }
 
-    /* Keep the line low for > 50 us to latch the frame. */
+    /* Keep the line low for 200 slots x 1.25 us = 250 us to latch. */
     for (i = 0; i < WS2812_RESET_SLOTS; i++) {
         s_dma[n++] = 0;
     }
@@ -199,6 +201,6 @@ void WS2812_Show(void)
         s_busy = 0;
     }
 
-    /* Extra latch margin (reset slots above already provide 62.5 us). */
+    /* Extra latch margin (reset slots above already provide 250 us). */
     HAL_Delay(1);
 }
