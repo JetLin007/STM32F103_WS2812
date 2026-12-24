@@ -42,7 +42,9 @@ static const char *const s_effect_names[WS2812_MENU_LEN] = {
     "M4 blue breathing",
     "M5 red/blue converge",
     "M6 beating heart",
-    "M7 static CNY yen mark (marked dots off)"
+    "M7 static CNY yen mark (marked dots off)",
+    "M8 blinking cartoon eye",
+    "M9 roaming yellow/green cartoon eye"
 };
 
 void SystemClock_Config(void);

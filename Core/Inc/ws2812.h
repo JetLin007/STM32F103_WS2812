@@ -50,6 +50,19 @@ extern "C" {
  * peak-current ground bounce that caused pink glitches at max breath. */
 #define WS2812_MASTER_BRIGHTNESS  25u
 
+/* Per-frame software current budget: sum of all transmitted G/R/B byte
+ * values across ONE panel. A fully-on channel contributes 255, and WS2812
+ * class LEDs draw roughly 12-20 mA per fully-on channel, so the cap bounds
+ * the average current of each panel to about
+ * WS2812_FRAME_BUDGET / 255 * (12..20 mA).
+ * Frames at or under the budget are sent untouched; a brighter frame is
+ * scaled proportionally at encode time (hue preserved). This is a safety
+ * net for weak USB supplies / thin wiring -- it cannot replace a proper
+ * 5 V supply and power wiring. Set to 0 to disable the limiter.
+ * Reference sums at MASTER_BRIGHTNESS=25: M9 open eye ~6688 (~0.3-0.5 A),
+ * M9 closed lid ~490, M8 open eye ~3825. */
+#define WS2812_FRAME_BUDGET       3000u
+
 void WS2812_Init(TIM_HandleTypeDef *htim, uint32_t channel);
 
 /* r/g/b are logical RGB values; the wire order is converted to GRB. */
@@ -59,6 +72,10 @@ void WS2812_Clear(void);
 /* Encode the whole framebuffer, send it with one DMA transfer and block
  * until the frame + reset/latch slots have been sent. */
 void WS2812_Show(void);
+
+/* Send only when the framebuffer differs from the last transmitted frame.
+ * force != 0 sends unconditionally (use on mode entry). */
+void WS2812_ShowIfChanged(uint8_t force);
 
 #ifdef __cplusplus
 }

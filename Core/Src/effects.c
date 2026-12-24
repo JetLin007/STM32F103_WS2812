@@ -515,6 +515,368 @@ static void WS2812_DIS_7(uint8_t enter)
     }
 }
 
+/* ---- Effect 8: blinking cartoon eye ------------------------------------- */
+/* One blink cycle is EYE_CYCLE_STEPS frames * EYE_FRAME_MS (40 ms) ~= 2.84 s:
+ * the eye stays fully open for 60 frames, closes over 3 frames, holds the
+ * closed U-shaped lid line for 4 frames (~160 ms), then reopens symmetrically.
+ *
+ * Geometry is the same normalized disk as the other effects. The open eye is
+ * an almond ellipse centred on the disk middle: dim grey sclera, blue iris,
+ * black pupil and one white catch-light. The closed eye is an explicit
+ * symmetric index table (eye_lid_idx[]) forming a shallow "U" / smile arc,
+ * because at lid scale 0 the discrete LED lattice would otherwise collapse
+ * into unrelated dots. */
+#define EYE_CYCLE_STEPS   71u
+#define EYE_HOLD_STEPS    60u
+#define EYE_FRAME_MS      40u
+
+#define EYE_W             0.94f    /* almond half width  (normalized disk) */
+#define EYE_H             0.60f    /* almond half height when fully open   */
+#define EYE_IRIS_R        0.39f
+#define EYE_PUPIL_R       0.205f
+#define EYE_GLINT_X       (-0.0625f)  /* exactly ring-1 k=4 LED (firmware idx 5) */
+#define EYE_GLINT_Y       (0.1083f)
+#define EYE_GLINT_D2      (0.05f * 0.05f)
+
+/* Closed lid arc matching the enlarged eye: ring 3 full lower arc
+ * idx 20..27 (from (0.352,-0.128) down to (+-0.065,-0.369) and back)
+ * plus ring 4 outer ends idx 38/48 at (+-0.483,-0.129): 10 LEDs. */
+static const uint16_t eye_lid_idx[] = {
+    20u, 21u, 22u, 23u, 24u, 25u, 26u, 27u, 38u, 48u
+};
+
+/* Vertical eyelid scale for a cycle step; *closed is set for the held
+ * closed-lid frames 63..66. */
+static float eye_lid_scale(uint8_t step, uint8_t *closed)
+{
+    *closed = 0u;
+
+    if (step < EYE_HOLD_STEPS) {
+        return 1.0f;
+    }
+
+    switch (step) {
+        case 60u: return 0.72f;
+        case 61u: return 0.42f;
+        case 62u: return 0.16f;
+        case 63u:
+        case 64u:
+        case 65u:
+        case 66u:
+            *closed = 1u;
+            return 0.0f;
+        case 67u: return 0.16f;
+        case 68u: return 0.42f;
+        case 69u: return 0.72f;
+        default:  return 1.0f;   /* step 70 */
+    }
+}
+
+static void eye_render(uint8_t step)
+{
+    uint16_t i;
+    uint16_t e;
+    uint8_t  closed;
+    uint8_t  is_lid;
+    float    lid;
+    float    half_h;
+    float    x;
+    float    y;
+    float    d2;
+    float    gx;
+    float    gy;
+
+    if (s_heart_geom_ready == 0u) {
+        heart_build_geometry();
+    }
+
+    lid = eye_lid_scale(step, &closed);
+    half_h = EYE_H * lid;
+
+    for (i = 0u; i < WS2812_LED_NUM; i++) {
+        x = s_heart_x[i];
+        y = s_heart_y[i];
+
+        if (closed != 0u) {
+            is_lid = 0u;
+            for (e = 0u; e < (uint16_t)(sizeof(eye_lid_idx) /
+                                        sizeof(eye_lid_idx[0])); e++) {
+                if (eye_lid_idx[e] == i) {
+                    is_lid = 1u;
+                    break;
+                }
+            }
+            if (is_lid != 0u) {
+                /* Warm amber closed eyelid line. */
+                WS2812_SetPixel(i, 255u, 170u, 60u);
+            } else {
+                WS2812_SetPixel(i, 0u, 0u, 0u);
+            }
+            continue;
+        }
+
+        /* Open almond eye: ellipse membership. */
+        if (((x / EYE_W) * (x / EYE_W) +
+             (y / half_h) * (y / half_h)) > 1.0f) {
+            WS2812_SetPixel(i, 0u, 0u, 0u);
+            continue;
+        }
+
+        /* Catch-light has top priority (it sits inside the pupil). */
+        gx = x - EYE_GLINT_X;
+        gy = y - EYE_GLINT_Y;
+        if ((gx * gx + gy * gy) < EYE_GLINT_D2) {
+            WS2812_SetPixel(i, 255u, 255u, 255u);
+            continue;
+        }
+
+        d2 = x * x + y * y;
+        if (d2 <= (EYE_PUPIL_R * EYE_PUPIL_R)) {
+            WS2812_SetPixel(i, 0u, 0u, 0u);        /* black pupil */
+        } else if (d2 <= (EYE_IRIS_R * EYE_IRIS_R)) {
+            WS2812_SetPixel(i, 30u, 150u, 255u);    /* blue iris */
+        } else {
+            WS2812_SetPixel(i, 128u, 128u, 128u);   /* dim white sclera */
+        }
+    }
+}
+
+/* Effect 8: periodic blink. Every step produces a new frame so continuous
+ * re-sending is intrinsic to the animation (unlike static M7). */
+static void WS2812_DIS_8(uint8_t enter)
+{
+    static uint8_t s_step = 0u;
+
+    if (enter != 0u) {
+        s_step = 0u;
+    }
+
+    eye_render(s_step);
+    WS2812_Show();
+    HAL_Delay(EYE_FRAME_MS);
+
+    s_step++;
+    if (s_step >= EYE_CYCLE_STEPS) {
+        s_step = 0u;
+    }
+}
+
+/* ---- Effect 9: roaming cartoon eye (reference picture style) ------------ */
+/* One big round yellow eye fills most of the disk: bright yellow sclera with
+ * a darker golden outer ring (the ring-7 LEDs), a large deep-green iris with
+ * an almost-black green rim, and two catch-lights (one big white, one small
+ * dimmer dot) that travel with the iris.
+ *
+ * The iris roams on a 192-step centre/right/centre/left trajectory with
+ * smoothstep ease and held end positions; the blink runs on the same 71-step
+ * schedule as M8, independently.
+ *
+ * The two channels use decoupled paces. Gaze advances one step per second
+ * (EYE9_GAZE_MS = 1000), while the blink phases tick at M8's 40 ms
+ * (EYE9_TICK_MS): a full close/open takes ~0.44 s, so blinks stay quick and
+ * natural instead of turning into slow motion. Every tick re-renders, but
+ * WS2812_ShowIfChanged() transmits only when the frame actually differs, so
+ * the long centre/hold and open-eye stretches still put nothing on the wire.
+ * Every WS2812_Show() is another chance for the marginal 3.3 V data link /
+ * supply to latch a wrong color, and the LEDs hold the latched frame without
+ * refresh; the slow gaze plus change-only sends keep transmissions rare
+ * without making blinks sluggish. On the mirrored second panel the identical
+ * frame drives a second eye, so both panels blink and look together. */
+#define EYE9_SCLERA_R     0.92f
+#define EYE9_RIM_R        0.80f   /* beyond this radius: golden rim color   */
+#define EYE9_IRIS_R       0.58f
+#define EYE9_IRIS_EDGE    0.515f  /* iris ring from EDGE..R is dark outline */
+#define EYE9_GAZE_AMP     0.18f
+#define EYE9_GAZE_STEPS   192u
+#define EYE9_GAZE_MS      1000u  /* one gaze step per second               */
+#define EYE9_TICK_MS      EYE_FRAME_MS /* blink tick: same 40 ms as M8      */
+#define EYE9_GAZE_DIV     (EYE9_GAZE_MS / EYE9_TICK_MS) /* 25 ticks = 1 s  */
+
+/* Catch-light offsets relative to the iris centre and max snap distance to
+ * the nearest LED. */
+#define EYE9_G1_DX        (-0.15f)
+#define EYE9_G1_DY        (0.19f)
+#define EYE9_G1_MAXD2     (0.13f * 0.13f)
+#define EYE9_G2_DX        (-0.27f)
+#define EYE9_G2_DY        (0.07f)
+#define EYE9_G2_MAXD2     (0.11f * 0.11f)
+
+static float eye9_smooth(float t)
+{
+    return t * t * (3.0f - 2.0f * t);
+}
+
+/* Horizontal iris centre offset for gaze step g (0..191). */
+static float eye9_gaze_cx(uint8_t g)
+{
+    if (g < 40u) {
+        return 0.0f;
+    }
+    if (g < 64u) {
+        return EYE9_GAZE_AMP * eye9_smooth((float)(g - 40u) / 24.0f);
+    }
+    if (g < 104u) {
+        return EYE9_GAZE_AMP;
+    }
+    if (g < 128u) {
+        return EYE9_GAZE_AMP * (1.0f - eye9_smooth((float)(g - 104u) / 24.0f));
+    }
+    if (g < 152u) {
+        return -EYE9_GAZE_AMP * eye9_smooth((float)(g - 128u) / 24.0f);
+    }
+    if (g < 176u) {
+        return -EYE9_GAZE_AMP;
+    }
+    return -EYE9_GAZE_AMP * (1.0f - eye9_smooth((float)(g - 176u) / 16.0f));
+}
+
+/* Find the nearest LED that lies inside the iris; returns its index and the
+ * squared distance. */
+static void eye9_nearest_in_iris(float tx, float ty, float cx,
+                                 uint16_t *idx, float *best_d2)
+{
+    uint16_t i;
+    float dx;
+    float dy;
+    float d2;
+
+    *idx = 0u;
+    *best_d2 = 1.0e9f;
+
+    for (i = 0u; i < WS2812_LED_NUM; i++) {
+        dx = s_heart_x[i] - cx;
+        dy = s_heart_y[i];
+        if ((dx * dx + dy * dy) > (EYE9_IRIS_R * EYE9_IRIS_R)) {
+            continue;
+        }
+        dx = s_heart_x[i] - tx;
+        dy = s_heart_y[i] - ty;
+        d2 = dx * dx + dy * dy;
+        if (d2 < *best_d2) {
+            *best_d2 = d2;
+            *idx = i;
+        }
+    }
+}
+
+static void eye9_render(uint8_t gaze, uint8_t blink)
+{
+    uint16_t i;
+    float    cx;
+    float    lid;
+    float    half_h;
+    uint8_t  closed;
+    uint16_t g1;
+    uint16_t g2;
+    float    g1d2;
+    float    g2d2;
+
+    if (s_heart_geom_ready == 0u) {
+        heart_build_geometry();
+    }
+
+    cx = eye9_gaze_cx(gaze);
+    lid = eye_lid_scale(blink, &closed);
+    half_h = EYE9_SCLERA_R * lid;
+
+    for (i = 0u; i < WS2812_LED_NUM; i++) {
+        float x = s_heart_x[i];
+        float y = s_heart_y[i];
+
+        if (closed != 0u) {
+            uint16_t e;
+            uint8_t is_lid = 0u;
+            for (e = 0u; e < (uint16_t)(sizeof(eye_lid_idx) /
+                                        sizeof(eye_lid_idx[0])); e++) {
+                if (eye_lid_idx[e] == i) {
+                    is_lid = 1u;
+                    break;
+                }
+            }
+            WS2812_SetPixel(i, is_lid ? 255u : 0u,
+                              is_lid ? 190u : 0u,
+                              is_lid ? 70u  : 0u);
+            continue;
+        }
+
+        /* Whole-eye almond/round clip, vertically squashed while blinking. */
+        if (((x / EYE9_SCLERA_R) * (x / EYE9_SCLERA_R) +
+             (y / half_h) * (y / half_h)) > 1.0f) {
+            WS2812_SetPixel(i, 0u, 0u, 0u);
+            continue;
+        }
+
+        {
+            float ix = x - cx;
+            float di2 = ix * ix + y * y;
+            if (di2 <= (EYE9_IRIS_R * EYE9_IRIS_R)) {
+                if (di2 >= (EYE9_IRIS_EDGE * EYE9_IRIS_EDGE)) {
+                    WS2812_SetPixel(i, 4u, 42u, 16u);   /* dark green rim   */
+                } else {
+                    WS2812_SetPixel(i, 16u, 132u, 46u); /* deep green iris  */
+                }
+            } else {
+                float d2 = x * x + y * y;
+                if (d2 > (EYE9_RIM_R * EYE9_RIM_R)) {
+                    WS2812_SetPixel(i, 255u, 178u, 44u); /* golden rim      */
+                } else {
+                    WS2812_SetPixel(i, 255u, 226u, 82u); /* yellow sclera   */
+                }
+            }
+        }
+    }
+
+    /* Two catch-lights snap to one iris LED each, travelling with the iris.
+     * Never draw them on a closed-lid frame (the amber arc is the whole
+     * picture then). */
+    if (closed == 0u) {
+        eye9_nearest_in_iris(cx + EYE9_G1_DX, EYE9_G1_DY, cx, &g1, &g1d2);
+        eye9_nearest_in_iris(cx + EYE9_G2_DX, EYE9_G2_DY, cx, &g2, &g2d2);
+        if (g1d2 < EYE9_G1_MAXD2) {
+            WS2812_SetPixel(g1, 255u, 255u, 255u);
+        }
+        if ((g2d2 < EYE9_G2_MAXD2) && (g2 != g1)) {
+            WS2812_SetPixel(g2, 150u, 190u, 165u);
+        }
+    }
+}
+
+/* Effect 9: roaming eye at 1 gaze step/second with a separate snappy blink
+ * tick (40 ms, same phase table as M8). The rendered frame is only
+ * transmitted when it actually differs from the last sent one. */
+static void WS2812_DIS_9(uint8_t enter)
+{
+    static uint8_t s_gaze = 0u;
+    static uint8_t s_blink = 0u;
+    static uint8_t s_gaze_div = 0u;
+
+    if (enter != 0u) {
+        s_gaze = 0u;
+        s_blink = 0u;
+        s_gaze_div = 0u;
+    }
+
+    eye9_render(s_gaze, s_blink);
+    WS2812_ShowIfChanged(enter);
+    HAL_Delay(EYE9_TICK_MS);
+
+    /* Blink phase advances every 40 ms tick (close+open ~0.44 s). */
+    s_blink++;
+    if (s_blink >= EYE_CYCLE_STEPS) {
+        s_blink = 0u;
+    }
+
+    /* Gaze advances only once every EYE9_GAZE_DIV ticks (~1 s). */
+    s_gaze_div++;
+    if (s_gaze_div >= EYE9_GAZE_DIV) {
+        s_gaze_div = 0u;
+        s_gaze++;
+        if (s_gaze >= EYE9_GAZE_STEPS) {
+            s_gaze = 0u;
+        }
+    }
+}
+
 void WS2812_main(void)
 {
     /* Detect a mode entry so M7 can send its static frame only once. */
@@ -542,6 +904,12 @@ void WS2812_main(void)
             break;
         case 6:
             WS2812_DIS_7(enter);
+            break;
+        case 7:
+            WS2812_DIS_8(enter);
+            break;
+        case 8:
+            WS2812_DIS_9(enter);
             break;
         default:
             WS2812_menu = 0;

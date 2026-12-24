@@ -42,6 +42,13 @@ static uint32_t           s_channel;
 static uint8_t  s_fb[WS2812_LED_NUM][3];
 static uint16_t s_dma[WS2812_SLOT_COUNT];
 
+/* Shadow of the last frame actually transmitted, for WS2812_ShowIfChanged().
+ * WS2812 LEDs hold their latched frame with no refresh, so an unchanged
+ * frame never needs re-sending -- and every extra transmission is another
+ * chance for a marginal 3.3 V link / supply to latch a wrong color. */
+static uint8_t  s_sent_fb[WS2812_LED_NUM][3];
+static uint8_t  s_sent_valid = 0u;
+
 static volatile uint8_t s_busy = 0;
 
 /* Configure PA7 / TIM1_CH1N as the second WS2812 data line. TIM1 is an
@@ -130,10 +137,26 @@ void WS2812_Show(void)
     uint8_t  c;
     int8_t   bit;
     uint32_t tickstart;
+    uint32_t total_units = 0u;
+    uint8_t  scale_frame = 0u;
 
     if (s_htim == 0) {
         return;
     }
+
+    /* Software current budget: sum the encoded (already brightness-scaled)
+     * duty bytes of the whole frame and, when over budget, scale every byte
+     * proportionally during encoding below. */
+    for (i = 0u; i < WS2812_LED_NUM; i++) {
+        total_units += (uint32_t)s_fb[i][0] +
+                       (uint32_t)s_fb[i][1] +
+                       (uint32_t)s_fb[i][2];
+    }
+#if (WS2812_FRAME_BUDGET > 0u)
+    if (total_units > (uint32_t)WS2812_FRAME_BUDGET) {
+        scale_frame = 1u;
+    }
+#endif
 
     /* Leading low slot: lets the first CC DMA request land before bits start. */
     s_dma[n++] = 0;
@@ -141,6 +164,11 @@ void WS2812_Show(void)
     for (i = 0; i < WS2812_LED_NUM; i++) {
         for (c = 0; c < 3; c++) {
             uint8_t value = s_fb[i][c];   /* G, R, B */
+            if (scale_frame != 0u) {
+                value = (uint8_t)(((uint32_t)value *
+                                   (uint32_t)WS2812_FRAME_BUDGET) /
+                                  total_units);
+            }
             for (bit = 7; bit >= 0; bit--) {
                 if (value & (uint8_t)(1u << bit)) {
                     s_dma[n++] = WS2812_T1H_CCR;
@@ -203,4 +231,16 @@ void WS2812_Show(void)
 
     /* Extra latch margin (reset slots above already provide 250 us). */
     HAL_Delay(1);
+}
+
+void WS2812_ShowIfChanged(uint8_t force)
+{
+    if ((force == 0u) && (s_sent_valid != 0u) &&
+        (memcmp(s_fb, s_sent_fb, sizeof(s_fb)) == 0)) {
+        return;
+    }
+
+    WS2812_Show();
+    memcpy(s_sent_fb, s_fb, sizeof(s_sent_fb));
+    s_sent_valid = 1u;
 }
