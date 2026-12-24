@@ -9629,7 +9629,7 @@ LOAD E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../
                 0x08000000                g_pfnVectors
                 0x0800010c                        . = ALIGN (0x4)
 
-.text           0x0800010c     0x7a70
+.text           0x0800010c     0x7aa0
                 0x0800010c                        . = ALIGN (0x4)
  *(.text)
  .text          0x0800010c      0x21c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
@@ -9696,910 +9696,910 @@ LOAD E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../
  .text.heart_build_geometry
                 0x08000984       0xf0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .text.WS2812_main
-                0x08000a74      0x5b4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+                0x08000a74      0x5e4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
                 0x08000a74                WS2812_main
  .text.__NVIC_SystemReset
-                0x08001028       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+                0x08001058       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
  .text.KEY_StartScan
-                0x0800104c        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
-                0x0800104c                KEY_StartScan
+                0x0800107c        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+                0x0800107c                KEY_StartScan
  .text.KEY1_Scan
-                0x08001058       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
-                0x08001058                KEY1_Scan
+                0x08001088       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+                0x08001088                KEY1_Scan
  .text.KEY2_Scan
-                0x08001100       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
-                0x08001100                KEY2_Scan
+                0x08001130       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+                0x08001130                KEY2_Scan
  .text.KEY_Tick
-                0x080011a8       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
-                0x080011a8                KEY_Tick
+                0x080011d8       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+                0x080011d8                KEY_Tick
  .text.CLI_Puts
-                0x080011d8       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08001208       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
  .text.CLI_ShowCurrent
-                0x08001200       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08001230       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
  .text.SystemClock_Config
-                0x08001230       0x7c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
-                0x08001230                SystemClock_Config
+                0x08001260       0x7c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08001260                SystemClock_Config
  .text.CLI_PrintHelp
-                0x080012ac       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
-                0x080012ac                CLI_PrintHelp
+                0x080012dc       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x080012dc                CLI_PrintHelp
  .text.startup.main
-                0x0800130c      0x2e4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
-                0x0800130c                main
+                0x0800133c      0x2e4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x0800133c                main
  .text.CLI_FeedByte
-                0x080015f0       0x4c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
-                0x080015f0                CLI_FeedByte
+                0x08001620       0x4c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08001620                CLI_FeedByte
  .text.HAL_UART_RxCpltCallback
-                0x0800163c       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
-                0x0800163c                HAL_UART_RxCpltCallback
+                0x0800166c       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x0800166c                HAL_UART_RxCpltCallback
  .text.HAL_UART_ErrorCallback
-                0x0800166c       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
-                0x0800166c                HAL_UART_ErrorCallback
+                0x0800169c       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x0800169c                HAL_UART_ErrorCallback
  .text.Error_Handler
-                0x0800168c        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
-                0x0800168c                Error_Handler
+                0x080016bc        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x080016bc                Error_Handler
  .text.menu_store_save
-                0x08001690       0x64 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
-                0x08001690                menu_store_save
+                0x080016c0       0x64 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
+                0x080016c0                menu_store_save
  .text.menu_store_init
-                0x080016f4       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
-                0x080016f4                menu_store_init
+                0x08001724       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
+                0x08001724                menu_store_init
  .text.HAL_MspInit
-                0x08001730       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
-                0x08001730                HAL_MspInit
+                0x08001760       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+                0x08001760                HAL_MspInit
  .text.HAL_TIM_PWM_MspInit
-                0x08001778       0x90 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
-                0x08001778                HAL_TIM_PWM_MspInit
+                0x080017a8       0x90 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+                0x080017a8                HAL_TIM_PWM_MspInit
  .text.HAL_TIM_MspPostInit
-                0x08001808       0x50 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
-                0x08001808                HAL_TIM_MspPostInit
+                0x08001838       0x50 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+                0x08001838                HAL_TIM_MspPostInit
  .text.HAL_UART_MspInit
-                0x08001858       0x88 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
-                0x08001858                HAL_UART_MspInit
+                0x08001888       0x88 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+                0x08001888                HAL_UART_MspInit
  .text.NMI_Handler
-                0x080018e0        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018e0                NMI_Handler
+                0x08001910        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001910                NMI_Handler
  .text.HardFault_Handler
-                0x080018e2        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018e2                HardFault_Handler
+                0x08001912        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001912                HardFault_Handler
  .text.MemManage_Handler
-                0x080018e4        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018e4                MemManage_Handler
+                0x08001914        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001914                MemManage_Handler
  .text.BusFault_Handler
-                0x080018e6        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018e6                BusFault_Handler
+                0x08001916        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001916                BusFault_Handler
  .text.UsageFault_Handler
-                0x080018e8        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018e8                UsageFault_Handler
+                0x08001918        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001918                UsageFault_Handler
  .text.SVC_Handler
-                0x080018ea        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018ea                SVC_Handler
+                0x0800191a        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x0800191a                SVC_Handler
  .text.DebugMon_Handler
-                0x080018ec        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018ec                DebugMon_Handler
+                0x0800191c        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x0800191c                DebugMon_Handler
  .text.PendSV_Handler
-                0x080018ee        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018ee                PendSV_Handler
+                0x0800191e        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x0800191e                PendSV_Handler
  .text.SysTick_Handler
-                0x080018f0       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x080018f0                SysTick_Handler
+                0x08001920       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001920                SysTick_Handler
  .text.DMA1_Channel6_IRQHandler
-                0x08001928        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x08001928                DMA1_Channel6_IRQHandler
+                0x08001958        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001958                DMA1_Channel6_IRQHandler
  .text.USART1_IRQHandler
-                0x08001934        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x08001934                USART1_IRQHandler
+                0x08001964        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001964                USART1_IRQHandler
  .text.USB_LP_CAN1_RX0_IRQHandler
-                0x08001940        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
-                0x08001940                USB_LP_CAN1_RX0_IRQHandler
+                0x08001970        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+                0x08001970                USB_LP_CAN1_RX0_IRQHandler
  .text.MX_USB_DEVICE_Init
-                0x0800194c       0xb8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
-                0x0800194c                MX_USB_DEVICE_Init
+                0x0800197c       0xb8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+                0x0800197c                MX_USB_DEVICE_Init
  .text.CDC_Itf_DeInit
-                0x08001a04        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x08001a34        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
  .text.CDC_Itf_Control
-                0x08001a10       0x68 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x08001a40       0x68 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
  .text.CDC_Itf_Receive
-                0x08001a78       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x08001aa8       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
  .text.CDC_Itf_Init
-                0x08001ab0       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x08001ae0       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
  .text.CDC_IsReady
-                0x08001ad0       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
-                0x08001ad0                CDC_IsReady
+                0x08001b00       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x08001b00                CDC_IsReady
  .text.CDC_TakeOpenEvent
-                0x08001af0       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
-                0x08001af0                CDC_TakeOpenEvent
+                0x08001b20       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x08001b20                CDC_TakeOpenEvent
  .text.CDC_Write
-                0x08001b00       0x88 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
-                0x08001b00                CDC_Write
+                0x08001b30       0x88 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x08001b30                CDC_Write
  .text.HAL_PCD_MspInit
-                0x08001b88       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001b88                HAL_PCD_MspInit
+                0x08001bb8       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001bb8                HAL_PCD_MspInit
  .text.HAL_PCD_SetupStageCallback
-                0x08001be8        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001be8                HAL_PCD_SetupStageCallback
+                0x08001c18        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c18                HAL_PCD_SetupStageCallback
  .text.HAL_PCD_DataOutStageCallback
-                0x08001bf4       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001bf4                HAL_PCD_DataOutStageCallback
+                0x08001c24       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c24                HAL_PCD_DataOutStageCallback
  .text.HAL_PCD_DataInStageCallback
-                0x08001c06       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001c06                HAL_PCD_DataInStageCallback
+                0x08001c36       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c36                HAL_PCD_DataInStageCallback
  .text.HAL_PCD_SOFCallback
-                0x08001c16        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001c16                HAL_PCD_SOFCallback
+                0x08001c46        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c46                HAL_PCD_SOFCallback
  .text.HAL_PCD_ResetCallback
-                0x08001c1e       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001c1e                HAL_PCD_ResetCallback
+                0x08001c4e       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c4e                HAL_PCD_ResetCallback
  .text.HAL_PCD_SuspendCallback
-                0x08001c38        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001c38                HAL_PCD_SuspendCallback
+                0x08001c68        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c68                HAL_PCD_SuspendCallback
  .text.HAL_PCD_ResumeCallback
-                0x08001c40        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001c40                HAL_PCD_ResumeCallback
+                0x08001c70        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c70                HAL_PCD_ResumeCallback
  .text.USBD_LL_Init
-                0x08001c48       0x80 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001c48                USBD_LL_Init
+                0x08001c78       0x80 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001c78                USBD_LL_Init
  .text.USBD_LL_Start
-                0x08001cc8        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001cc8                USBD_LL_Start
- .text.USBD_LL_OpenEP
-                0x08001cd6       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001cd6                USBD_LL_OpenEP
- .text.USBD_LL_CloseEP
-                0x08001cea        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001cea                USBD_LL_CloseEP
- .text.USBD_LL_StallEP
                 0x08001cf8        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001cf8                USBD_LL_StallEP
+                0x08001cf8                USBD_LL_Start
+ .text.USBD_LL_OpenEP
+                0x08001d06       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d06                USBD_LL_OpenEP
+ .text.USBD_LL_CloseEP
+                0x08001d1a        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d1a                USBD_LL_CloseEP
+ .text.USBD_LL_StallEP
+                0x08001d28        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d28                USBD_LL_StallEP
  .text.USBD_LL_ClearStallEP
-                0x08001d06        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d06                USBD_LL_ClearStallEP
- .text.USBD_LL_IsStallEP
-                0x08001d14       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d14                USBD_LL_IsStallEP
- .text.USBD_LL_SetUSBAddress
                 0x08001d36        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d36                USBD_LL_SetUSBAddress
+                0x08001d36                USBD_LL_ClearStallEP
+ .text.USBD_LL_IsStallEP
+                0x08001d44       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d44                USBD_LL_IsStallEP
+ .text.USBD_LL_SetUSBAddress
+                0x08001d66        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d66                USBD_LL_SetUSBAddress
  .text.USBD_LL_Transmit
-                0x08001d44        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d44                USBD_LL_Transmit
+                0x08001d74        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d74                USBD_LL_Transmit
  .text.USBD_LL_PrepareReceive
-                0x08001d52        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d52                USBD_LL_PrepareReceive
+                0x08001d82        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d82                USBD_LL_PrepareReceive
  .text.USBD_LL_GetRxDataSize
-                0x08001d60        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d60                USBD_LL_GetRxDataSize
+                0x08001d90        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d90                USBD_LL_GetRxDataSize
  .text.USBD_static_malloc
-                0x08001d68        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d68                USBD_static_malloc
+                0x08001d98        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001d98                USBD_static_malloc
  .text.USBD_static_free
-                0x08001d70        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
-                0x08001d70                USBD_static_free
- *fill*         0x08001d72        0x2 
+                0x08001da0        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x08001da0                USBD_static_free
+ *fill*         0x08001da2        0x2 
  .text.USBD_VCP_DeviceDescriptor
-                0x08001d74        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
-                0x08001d74                USBD_VCP_DeviceDescriptor
+                0x08001da4        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08001da4                USBD_VCP_DeviceDescriptor
  .text.USBD_VCP_LangIDStrDescriptor
-                0x08001d80        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
-                0x08001d80                USBD_VCP_LangIDStrDescriptor
+                0x08001db0        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08001db0                USBD_VCP_LangIDStrDescriptor
  .text.IntToUnicode
-                0x08001d8c       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08001dbc       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
  .text.USBD_VCP_SerialStrDescriptor
-                0x08001db4       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
-                0x08001db4                USBD_VCP_SerialStrDescriptor
+                0x08001de4       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08001de4                USBD_VCP_SerialStrDescriptor
  .text.USBD_VCP_ProductStrDescriptor
-                0x08001df0       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
-                0x08001df0                USBD_VCP_ProductStrDescriptor
- .text.USBD_VCP_ManufacturerStrDescriptor
-                0x08001e08       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
-                0x08001e08                USBD_VCP_ManufacturerStrDescriptor
- .text.USBD_VCP_ConfigStrDescriptor
                 0x08001e20       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
-                0x08001e20                USBD_VCP_ConfigStrDescriptor
- .text.USBD_VCP_InterfaceStrDescriptor
+                0x08001e20                USBD_VCP_ProductStrDescriptor
+ .text.USBD_VCP_ManufacturerStrDescriptor
                 0x08001e38       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
-                0x08001e38                USBD_VCP_InterfaceStrDescriptor
+                0x08001e38                USBD_VCP_ManufacturerStrDescriptor
+ .text.USBD_VCP_ConfigStrDescriptor
+                0x08001e50       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08001e50                USBD_VCP_ConfigStrDescriptor
+ .text.USBD_VCP_InterfaceStrDescriptor
+                0x08001e68       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08001e68                USBD_VCP_InterfaceStrDescriptor
  .text.WS2812_SetPixel
-                0x08001e50       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
-                0x08001e50                WS2812_SetPixel
+                0x08001e80       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+                0x08001e80                WS2812_SetPixel
  .text.WS2812_Clear
-                0x08001e6c       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
-                0x08001e6c                WS2812_Clear
+                0x08001e9c       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+                0x08001e9c                WS2812_Clear
  .text.WS2812_Init
-                0x08001e7c       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
-                0x08001e7c                WS2812_Init
+                0x08001eac       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+                0x08001eac                WS2812_Init
  .text.HAL_TIM_PWM_PulseFinishedCallback
-                0x08001e90       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
-                0x08001e90                HAL_TIM_PWM_PulseFinishedCallback
+                0x08001ec0       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+                0x08001ec0                HAL_TIM_PWM_PulseFinishedCallback
  .text.WS2812_Show
-                0x08001ea8       0xd8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
-                0x08001ea8                WS2812_Show
+                0x08001ed8       0xd8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+                0x08001ed8                WS2812_Show
  .text.HAL_InitTick
-                0x08001f80       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
-                0x08001f80                HAL_InitTick
+                0x08001fb0       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+                0x08001fb0                HAL_InitTick
  .text.HAL_Init
-                0x08001fc8       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
-                0x08001fc8                HAL_Init
+                0x08001ff8       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+                0x08001ff8                HAL_Init
  .text.HAL_IncTick
-                0x08001fec       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
-                0x08001fec                HAL_IncTick
+                0x0800201c       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+                0x0800201c                HAL_IncTick
  .text.HAL_GetTick
-                0x08002004        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
-                0x08002004                HAL_GetTick
+                0x08002034        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+                0x08002034                HAL_GetTick
  .text.HAL_Delay
-                0x08002010       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
-                0x08002010                HAL_Delay
+                0x08002040       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+                0x08002040                HAL_Delay
  .text.HAL_NVIC_SetPriorityGrouping
-                0x08002034       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
-                0x08002034                HAL_NVIC_SetPriorityGrouping
+                0x08002064       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+                0x08002064                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x08002058       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
-                0x08002058                HAL_NVIC_SetPriority
+                0x08002088       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+                0x08002088                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x080020b4       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
-                0x080020b4                HAL_NVIC_EnableIRQ
+                0x080020e4       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+                0x080020e4                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x080020d0       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
-                0x080020d0                HAL_SYSTICK_Config
+                0x08002100       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+                0x08002100                HAL_SYSTICK_Config
  .text.HAL_DMA_Init
-                0x080020f8       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
-                0x080020f8                HAL_DMA_Init
+                0x08002128       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+                0x08002128                HAL_DMA_Init
  .text.HAL_DMA_Start_IT
-                0x08002158       0x78 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
-                0x08002158                HAL_DMA_Start_IT
+                0x08002188       0x78 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+                0x08002188                HAL_DMA_Start_IT
  .text.HAL_DMA_Abort
-                0x080021d0       0x3e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
-                0x080021d0                HAL_DMA_Abort
- *fill*         0x0800220e        0x2 
+                0x08002200       0x3e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+                0x08002200                HAL_DMA_Abort
+ *fill*         0x0800223e        0x2 
  .text.HAL_DMA_Abort_IT
-                0x08002210       0x8c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
-                0x08002210                HAL_DMA_Abort_IT
+                0x08002240       0x8c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+                0x08002240                HAL_DMA_Abort_IT
  .text.HAL_DMA_IRQHandler
-                0x0800229c      0x128 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
-                0x0800229c                HAL_DMA_IRQHandler
+                0x080022cc      0x128 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+                0x080022cc                HAL_DMA_IRQHandler
  .text.FLASH_SetErrorCode
-                0x080023c4       0x50 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+                0x080023f4       0x50 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
  .text.HAL_FLASH_Unlock
-                0x08002414       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
-                0x08002414                HAL_FLASH_Unlock
+                0x08002444       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+                0x08002444                HAL_FLASH_Unlock
  .text.HAL_FLASH_Lock
-                0x08002438       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
-                0x08002438                HAL_FLASH_Lock
+                0x08002468       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+                0x08002468                HAL_FLASH_Lock
  .text.FLASH_WaitForLastOperation
-                0x0800244c       0x54 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
-                0x0800244c                FLASH_WaitForLastOperation
+                0x0800247c       0x54 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+                0x0800247c                FLASH_WaitForLastOperation
  .text.HAL_FLASH_Program
-                0x080024a0       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
-                0x080024a0                HAL_FLASH_Program
+                0x080024d0       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+                0x080024d0                HAL_FLASH_Program
  .text.FLASH_PageErase
-                0x08002548       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
-                0x08002548                FLASH_PageErase
+                0x08002578       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
+                0x08002578                FLASH_PageErase
  .text.HAL_FLASHEx_Erase
-                0x0800256c       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
-                0x0800256c                HAL_FLASHEx_Erase
+                0x0800259c       0xa8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
+                0x0800259c                HAL_FLASHEx_Erase
  .text.HAL_GPIO_Init
-                0x08002614      0x1a8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
-                0x08002614                HAL_GPIO_Init
+                0x08002644      0x1a8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+                0x08002644                HAL_GPIO_Init
  .text.HAL_GPIO_ReadPin
-                0x080027bc        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
-                0x080027bc                HAL_GPIO_ReadPin
+                0x080027ec        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+                0x080027ec                HAL_GPIO_ReadPin
  .text.HAL_GPIO_WritePin
-                0x080027c8        0xa E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
-                0x080027c8                HAL_GPIO_WritePin
+                0x080027f8        0xa E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+                0x080027f8                HAL_GPIO_WritePin
  .text.HAL_GPIO_TogglePin
-                0x080027d2       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
-                0x080027d2                HAL_GPIO_TogglePin
+                0x08002802       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+                0x08002802                HAL_GPIO_TogglePin
  .text.HAL_PCD_Init
-                0x080027e4       0xc2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x080027e4                HAL_PCD_Init
+                0x08002814       0xc2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x08002814                HAL_PCD_Init
  .text.HAL_PCD_Start
-                0x080028a6       0x32 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x080028a6                HAL_PCD_Start
+                0x080028d6       0x32 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x080028d6                HAL_PCD_Start
  .text.HAL_PCD_SetAddress
-                0x080028d8       0x26 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x080028d8                HAL_PCD_SetAddress
- *fill*         0x080028fe        0x2 
+                0x08002908       0x26 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x08002908                HAL_PCD_SetAddress
+ *fill*         0x0800292e        0x2 
  .text.HAL_PCD_IRQHandler
-                0x08002900      0x980 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x08002900                HAL_PCD_IRQHandler
+                0x08002930      0x980 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x08002930                HAL_PCD_IRQHandler
  .text.HAL_PCD_EP_Open
-                0x08003280       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x08003280                HAL_PCD_EP_Open
+                0x080032b0       0x60 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x080032b0                HAL_PCD_EP_Open
  .text.HAL_PCD_EP_Close
-                0x080032e0       0x4c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x080032e0                HAL_PCD_EP_Close
+                0x08003310       0x4c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x08003310                HAL_PCD_EP_Close
  .text.HAL_PCD_EP_Receive
-                0x0800332c       0x2e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x0800332c                HAL_PCD_EP_Receive
+                0x0800335c       0x2e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x0800335c                HAL_PCD_EP_Receive
  .text.HAL_PCD_EP_GetRxCount
-                0x0800335a       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x0800335a                HAL_PCD_EP_GetRxCount
+                0x0800338a       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x0800338a                HAL_PCD_EP_GetRxCount
  .text.HAL_PCD_EP_Transmit
-                0x0800336a       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x0800336a                HAL_PCD_EP_Transmit
+                0x0800339a       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x0800339a                HAL_PCD_EP_Transmit
  .text.HAL_PCD_EP_SetStall
-                0x0800339a       0x6c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x0800339a                HAL_PCD_EP_SetStall
+                0x080033ca       0x6c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x080033ca                HAL_PCD_EP_SetStall
  .text.HAL_PCD_EP_ClrStall
-                0x08003406       0x64 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
-                0x08003406                HAL_PCD_EP_ClrStall
+                0x08003436       0x64 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x08003436                HAL_PCD_EP_ClrStall
  .text.HAL_PCDEx_PMAConfig
-                0x0800346a       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
-                0x0800346a                HAL_PCDEx_PMAConfig
+                0x0800349a       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
+                0x0800349a                HAL_PCDEx_PMAConfig
  .text.HAL_PCDEx_SetConnectionState
-                0x0800349a        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
-                0x0800349a                HAL_PCDEx_SetConnectionState
+                0x080034ca        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
+                0x080034ca                HAL_PCDEx_SetConnectionState
  .text.HAL_RCC_OscConfig
-                0x0800349c      0x33c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
-                0x0800349c                HAL_RCC_OscConfig
+                0x080034cc      0x33c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x080034cc                HAL_RCC_OscConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x080037d8       0x4c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
-                0x080037d8                HAL_RCC_GetSysClockFreq
+                0x08003808       0x4c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x08003808                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_ClockConfig
-                0x08003824      0x138 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
-                0x08003824                HAL_RCC_ClockConfig
+                0x08003854      0x138 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x08003854                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetPCLK1Freq
-                0x0800395c       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
-                0x0800395c                HAL_RCC_GetPCLK1Freq
+                0x0800398c       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x0800398c                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetPCLK2Freq
-                0x0800397c       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
-                0x0800397c                HAL_RCC_GetPCLK2Freq
+                0x080039ac       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x080039ac                HAL_RCC_GetPCLK2Freq
  .text.HAL_RCCEx_PeriphCLKConfig
-                0x0800399c       0xf4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
-                0x0800399c                HAL_RCCEx_PeriphCLKConfig
+                0x080039cc       0xf4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
+                0x080039cc                HAL_RCCEx_PeriphCLKConfig
  .text.TIM_OC1_SetConfig
-                0x08003a90       0x54 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003ac0       0x54 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
  .text.TIM_OC3_SetConfig
-                0x08003ae4       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003b14       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
  .text.TIM_OC4_SetConfig
-                0x08003b3c       0x44 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003b6c       0x44 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
  .text.TIM_DMADelayPulseCplt
-                0x08003b80       0x6a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003bb0       0x6a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
  .text.HAL_TIM_PWM_PulseFinishedHalfCpltCallback
-                0x08003bea        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003bea                HAL_TIM_PWM_PulseFinishedHalfCpltCallback
+                0x08003c1a        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003c1a                HAL_TIM_PWM_PulseFinishedHalfCpltCallback
  .text.TIM_DMADelayPulseHalfCplt
-                0x08003bec       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003bec                TIM_DMADelayPulseHalfCplt
+                0x08003c1c       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003c1c                TIM_DMADelayPulseHalfCplt
  .text.HAL_TIM_ErrorCallback
-                0x08003c24        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003c24                HAL_TIM_ErrorCallback
+                0x08003c54        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003c54                HAL_TIM_ErrorCallback
  .text.TIM_DMAError
-                0x08003c26       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003c26                TIM_DMAError
- *fill*         0x08003c7e        0x2 
+                0x08003c56       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003c56                TIM_DMAError
+ *fill*         0x08003cae        0x2 
  .text.TIM_Base_SetConfig
-                0x08003c80       0x78 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003c80                TIM_Base_SetConfig
+                0x08003cb0       0x78 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003cb0                TIM_Base_SetConfig
  .text.HAL_TIM_PWM_Init
-                0x08003cf8       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003cf8                HAL_TIM_PWM_Init
+                0x08003d28       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003d28                HAL_TIM_PWM_Init
  .text.TIM_OC2_SetConfig
-                0x08003d50       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003d50                TIM_OC2_SetConfig
+                0x08003d80       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003d80                TIM_OC2_SetConfig
  .text.HAL_TIM_PWM_ConfigChannel
-                0x08003dac       0xac E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003dac                HAL_TIM_PWM_ConfigChannel
+                0x08003ddc       0xac E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003ddc                HAL_TIM_PWM_ConfigChannel
  .text.TIM_CCxChannelCmd
-                0x08003e58       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003e58                TIM_CCxChannelCmd
+                0x08003e88       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003e88                TIM_CCxChannelCmd
  .text.HAL_TIM_OC_Start_DMA
-                0x08003e74      0x170 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003e74                HAL_TIM_OC_Start_DMA
+                0x08003ea4      0x170 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08003ea4                HAL_TIM_OC_Start_DMA
  .text.HAL_TIM_PWM_Start_DMA
-                0x08003fe4        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003fe4                HAL_TIM_PWM_Start_DMA
+                0x08004014        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08004014                HAL_TIM_PWM_Start_DMA
  .text.HAL_TIM_OC_Stop_DMA
-                0x08003fe8       0xc4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x08003fe8                HAL_TIM_OC_Stop_DMA
+                0x08004018       0xc4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x08004018                HAL_TIM_OC_Stop_DMA
  .text.HAL_TIM_PWM_Stop_DMA
-                0x080040ac        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
-                0x080040ac                HAL_TIM_PWM_Stop_DMA
+                0x080040dc        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x080040dc                HAL_TIM_PWM_Stop_DMA
  .text.UART_EndRxTransfer
-                0x080040b0       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x080040e0       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
  .text.UART_SetConfig
-                0x0800410c       0x74 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0800413c       0x74 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
  .text.UART_WaitOnFlagUntilTimeout.constprop.0
-                0x08004180       0x64 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x080041b0       0x64 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
  .text.HAL_UART_Init
-                0x080041e4       0x5e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
-                0x080041e4                HAL_UART_Init
+                0x08004214       0x5e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x08004214                HAL_UART_Init
  .text.HAL_UART_Transmit
-                0x08004242       0x9a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
-                0x08004242                HAL_UART_Transmit
+                0x08004272       0x9a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x08004272                HAL_UART_Transmit
  .text.HAL_UART_TxCpltCallback
-                0x080042dc        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
-                0x080042dc                HAL_UART_TxCpltCallback
+                0x0800430c        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0800430c                HAL_UART_TxCpltCallback
  .text.UART_DMAAbortOnError
-                0x080042de        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0800430e        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
  .text.HAL_UARTEx_RxEventCallback
-                0x080042ec        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
-                0x080042ec                HAL_UARTEx_RxEventCallback
+                0x0800431c        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0800431c                HAL_UARTEx_RxEventCallback
  .text.UART_Receive_IT.isra.0
-                0x080042ee       0xb2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0800431e       0xb2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
  .text.HAL_UART_IRQHandler
-                0x080043a0      0x29c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
-                0x080043a0                HAL_UART_IRQHandler
+                0x080043d0      0x29c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x080043d0                HAL_UART_IRQHandler
  .text.UART_Start_Receive_IT
-                0x0800463c       0x32 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
-                0x0800463c                UART_Start_Receive_IT
+                0x0800466c       0x32 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0800466c                UART_Start_Receive_IT
  .text.HAL_UART_Receive_IT
-                0x0800466e       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
-                0x0800466e                HAL_UART_Receive_IT
+                0x0800469e       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0800469e                HAL_UART_Receive_IT
  .text.USB_CoreInit
-                0x08004690        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004690                USB_CoreInit
+                0x080046c0        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x080046c0                USB_CoreInit
  .text.USB_EnableGlobalInt
-                0x0800469e       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x0800469e                USB_EnableGlobalInt
+                0x080046ce       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x080046ce                USB_EnableGlobalInt
  .text.USB_DisableGlobalInt
-                0x080046b0       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x080046b0                USB_DisableGlobalInt
+                0x080046e0       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x080046e0                USB_DisableGlobalInt
  .text.USB_SetCurrentMode
-                0x080046c4        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x080046c4                USB_SetCurrentMode
+                0x080046f4        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x080046f4                USB_SetCurrentMode
  .text.USB_DevInit
-                0x080046c8       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x080046c8                USB_DevInit
- *fill*         0x080046ea        0x2 
+                0x080046f8       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x080046f8                USB_DevInit
+ *fill*         0x0800471a        0x2 
  .text.USB_ActivateEndpoint
-                0x080046ec      0x29c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x080046ec                USB_ActivateEndpoint
+                0x0800471c      0x29c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x0800471c                USB_ActivateEndpoint
  .text.USB_DeactivateEndpoint
-                0x08004988      0x176 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004988                USB_DeactivateEndpoint
+                0x080049b8      0x176 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x080049b8                USB_DeactivateEndpoint
  .text.USB_EPSetStall
-                0x08004afe       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004afe                USB_EPSetStall
+                0x08004b2e       0x38 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004b2e                USB_EPSetStall
  .text.USB_EPClearStall
-                0x08004b36       0x82 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004b36                USB_EPClearStall
+                0x08004b66       0x82 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004b66                USB_EPClearStall
  .text.USB_SetDevAddress
-                0x08004bb8        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004bb8                USB_SetDevAddress
+                0x08004be8        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004be8                USB_SetDevAddress
  .text.USB_DevConnect
-                0x08004bc4        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004bc4                USB_DevConnect
+                0x08004bf4        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004bf4                USB_DevConnect
  .text.USB_DevDisconnect
-                0x08004bc8        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004bc8                USB_DevDisconnect
+                0x08004bf8        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004bf8                USB_DevDisconnect
  .text.USB_ReadInterrupts
-                0x08004bcc        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004bcc                USB_ReadInterrupts
+                0x08004bfc        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004bfc                USB_ReadInterrupts
  .text.USB_EP0_OutStart
-                0x08004bd4        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004bd4                USB_EP0_OutStart
+                0x08004c04        0x4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004c04                USB_EP0_OutStart
  .text.USB_WritePMA
-                0x08004bd8       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004bd8                USB_WritePMA
+                0x08004c08       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004c08                USB_WritePMA
  .text.USB_EPStartXfer
-                0x08004bf8      0x41c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08004bf8                USB_EPStartXfer
+                0x08004c28      0x41c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08004c28                USB_EPStartXfer
  .text.USB_ReadPMA
-                0x08005014       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
-                0x08005014                USB_ReadPMA
+                0x08005044       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x08005044                USB_ReadPMA
  .text.USBD_Init
-                0x08005048       0x2a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x08005048                USBD_Init
+                0x08005078       0x2a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x08005078                USBD_Init
  .text.USBD_RegisterClass
-                0x08005072        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x08005072                USBD_RegisterClass
+                0x080050a2        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080050a2                USBD_RegisterClass
  .text.USBD_Start
-                0x08005080        0xa E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x08005080                USBD_Start
+                0x080050b0        0xa E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080050b0                USBD_Start
  .text.USBD_SetClassConfig
-                0x0800508a       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x0800508a                USBD_SetClassConfig
+                0x080050ba       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080050ba                USBD_SetClassConfig
  .text.USBD_ClrClassConfig
-                0x080050a4        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x080050a4                USBD_ClrClassConfig
+                0x080050d4        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080050d4                USBD_ClrClassConfig
  .text.USBD_LL_SetupStage
-                0x080050b2       0x5e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x080050b2                USBD_LL_SetupStage
+                0x080050e2       0x5e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080050e2                USBD_LL_SetupStage
  .text.USBD_LL_DataOutStage
-                0x08005110       0x70 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x08005110                USBD_LL_DataOutStage
+                0x08005140       0x70 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x08005140                USBD_LL_DataOutStage
  .text.USBD_LL_DataInStage
-                0x08005180       0xbc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x08005180                USBD_LL_DataInStage
+                0x080051b0       0xbc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080051b0                USBD_LL_DataInStage
  .text.USBD_LL_Reset
-                0x0800523c       0x4e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x0800523c                USBD_LL_Reset
+                0x0800526c       0x4e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x0800526c                USBD_LL_Reset
  .text.USBD_LL_SetSpeed
-                0x0800528a        0x6 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x0800528a                USBD_LL_SetSpeed
+                0x080052ba        0x6 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080052ba                USBD_LL_SetSpeed
  .text.USBD_LL_Suspend
-                0x08005290       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x08005290                USBD_LL_Suspend
+                0x080052c0       0x12 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080052c0                USBD_LL_Suspend
  .text.USBD_LL_Resume
-                0x080052a2       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x080052a2                USBD_LL_Resume
+                0x080052d2       0x14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080052d2                USBD_LL_Resume
  .text.USBD_LL_SOF
-                0x080052b6       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
-                0x080052b6                USBD_LL_SOF
+                0x080052e6       0x18 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x080052e6                USBD_LL_SOF
  .text.USBD_CtlError.constprop.0
-                0x080052ce       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x080052fe       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
  .text.USBD_StdDevReq
-                0x080052e4      0x294 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
-                0x080052e4                USBD_StdDevReq
+                0x08005314      0x294 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x08005314                USBD_StdDevReq
  .text.USBD_StdItfReq
-                0x08005578       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
-                0x08005578                USBD_StdItfReq
+                0x080055a8       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x080055a8                USBD_StdItfReq
  .text.USBD_StdEPReq
-                0x080055c0      0x130 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
-                0x080055c0                USBD_StdEPReq
+                0x080055f0      0x130 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x080055f0                USBD_StdEPReq
  .text.USBD_ParseSetupRequest
-                0x080056f0       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
-                0x080056f0                USBD_ParseSetupRequest
+                0x08005720       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x08005720                USBD_ParseSetupRequest
  .text.USBD_CtlError
-                0x08005706       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
-                0x08005706                USBD_CtlError
+                0x08005736       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x08005736                USBD_CtlError
  .text.USBD_GetString
-                0x0800571c       0x36 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
-                0x0800571c                USBD_GetString
+                0x0800574c       0x36 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x0800574c                USBD_GetString
  .text.USBD_CtlSendData
-                0x08005752       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
-                0x08005752                USBD_CtlSendData
+                0x08005782       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+                0x08005782                USBD_CtlSendData
  .text.USBD_CtlContinueSendData
-                0x0800576c       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
-                0x0800576c                USBD_CtlContinueSendData
+                0x0800579c       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+                0x0800579c                USBD_CtlContinueSendData
  .text.USBD_CtlPrepareRx
-                0x0800577c       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
-                0x0800577c                USBD_CtlPrepareRx
+                0x080057ac       0x1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+                0x080057ac                USBD_CtlPrepareRx
  .text.USBD_CtlContinueRx
-                0x08005796       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
-                0x08005796                USBD_CtlContinueRx
+                0x080057c6       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+                0x080057c6                USBD_CtlContinueRx
  .text.USBD_CtlSendStatus
-                0x080057a6       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
-                0x080057a6                USBD_CtlSendStatus
+                0x080057d6       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+                0x080057d6                USBD_CtlSendStatus
  .text.USBD_CtlReceiveStatus
-                0x080057bc       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
-                0x080057bc                USBD_CtlReceiveStatus
+                0x080057ec       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+                0x080057ec                USBD_CtlReceiveStatus
  .text.USBD_CDC_EP0_RxReady
-                0x080057d2       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
- *fill*         0x080057fa        0x2 
+                0x08005802       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+ *fill*         0x0800582a        0x2 
  .text.USBD_CDC_GetFSCfgDesc
-                0x080057fc        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x0800582c        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_GetHSCfgDesc
-                0x08005808        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005838        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_GetOtherSpeedCfgDesc
-                0x08005814        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005844        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_GetDeviceQualifierDescriptor
-                0x08005820        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
-                0x08005820                USBD_CDC_GetDeviceQualifierDescriptor
+                0x08005850        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005850                USBD_CDC_GetDeviceQualifierDescriptor
  .text.USBD_CDC_DataOut
-                0x0800582c       0x2e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x0800585c       0x2e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_DataIn
-                0x0800585a       0x40 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x0800588a       0x40 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_Setup
-                0x0800589a       0xa2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x080058ca       0xa2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_DeInit
-                0x0800593c       0x42 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x0800596c       0x42 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_Init
-                0x0800597e       0x8c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x080059ae       0x8c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .text.USBD_CDC_RegisterInterface
-                0x08005a0a        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
-                0x08005a0a                USBD_CDC_RegisterInterface
+                0x08005a3a        0xe E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005a3a                USBD_CDC_RegisterInterface
  .text.USBD_CDC_SetTxBuffer
-                0x08005a18       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
-                0x08005a18                USBD_CDC_SetTxBuffer
+                0x08005a48       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005a48                USBD_CDC_SetTxBuffer
  .text.USBD_CDC_SetRxBuffer
-                0x08005a28        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
-                0x08005a28                USBD_CDC_SetRxBuffer
+                0x08005a58        0xc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005a58                USBD_CDC_SetRxBuffer
  .text.USBD_CDC_TransmitPacket
-                0x08005a34       0x32 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
-                0x08005a34                USBD_CDC_TransmitPacket
+                0x08005a64       0x32 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005a64                USBD_CDC_TransmitPacket
  .text.USBD_CDC_ReceivePacket
-                0x08005a66       0x26 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
-                0x08005a66                USBD_CDC_ReceivePacket
+                0x08005a96       0x26 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x08005a96                USBD_CDC_ReceivePacket
  .text.SystemInit
-                0x08005a8c        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
-                0x08005a8c                SystemInit
- *fill*         0x08005a8e        0x2 
+                0x08005abc        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+                0x08005abc                SystemInit
+ *fill*         0x08005abe        0x2 
  .text.Reset_Handler
-                0x08005a90       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\startup_stm32f103xb.o
-                0x08005a90                Reset_Handler
+                0x08005ac0       0x48 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\startup_stm32f103xb.o
+                0x08005ac0                Reset_Handler
  .text.Default_Handler
-                0x08005ad8        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\startup_stm32f103xb.o
-                0x08005ad8                RTC_Alarm_IRQHandler
-                0x08005ad8                EXTI2_IRQHandler
-                0x08005ad8                TIM1_CC_IRQHandler
-                0x08005ad8                PVD_IRQHandler
-                0x08005ad8                EXTI3_IRQHandler
-                0x08005ad8                EXTI0_IRQHandler
-                0x08005ad8                I2C2_EV_IRQHandler
-                0x08005ad8                ADC1_2_IRQHandler
-                0x08005ad8                SPI1_IRQHandler
-                0x08005ad8                TAMPER_IRQHandler
-                0x08005ad8                DMA1_Channel4_IRQHandler
-                0x08005ad8                USART3_IRQHandler
-                0x08005ad8                RTC_IRQHandler
-                0x08005ad8                DMA1_Channel7_IRQHandler
-                0x08005ad8                CAN1_RX1_IRQHandler
-                0x08005ad8                TIM4_IRQHandler
-                0x08005ad8                I2C1_EV_IRQHandler
-                0x08005ad8                TIM3_IRQHandler
-                0x08005ad8                RCC_IRQHandler
-                0x08005ad8                TIM1_TRG_COM_IRQHandler
-                0x08005ad8                DMA1_Channel1_IRQHandler
-                0x08005ad8                Default_Handler
-                0x08005ad8                EXTI15_10_IRQHandler
-                0x08005ad8                EXTI9_5_IRQHandler
-                0x08005ad8                SPI2_IRQHandler
-                0x08005ad8                DMA1_Channel5_IRQHandler
-                0x08005ad8                EXTI4_IRQHandler
-                0x08005ad8                USB_HP_CAN1_TX_IRQHandler
-                0x08005ad8                DMA1_Channel3_IRQHandler
-                0x08005ad8                TIM1_UP_IRQHandler
-                0x08005ad8                WWDG_IRQHandler
-                0x08005ad8                TIM2_IRQHandler
-                0x08005ad8                TIM1_BRK_IRQHandler
-                0x08005ad8                EXTI1_IRQHandler
-                0x08005ad8                USART2_IRQHandler
-                0x08005ad8                I2C2_ER_IRQHandler
-                0x08005ad8                DMA1_Channel2_IRQHandler
-                0x08005ad8                CAN1_SCE_IRQHandler
-                0x08005ad8                FLASH_IRQHandler
-                0x08005ad8                I2C1_ER_IRQHandler
-                0x08005ad8                USBWakeUp_IRQHandler
- *fill*         0x08005ada        0x2 
- .text.atan2f   0x08005adc        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-wf_atan2.o)
-                0x08005adc                atan2f
- .text.expf     0x08005ae0       0x50 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-wf_exp.o)
-                0x08005ae0                expf
- .text.sqrtf    0x08005b30       0x3c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-wf_sqrt.o)
-                0x08005b30                sqrtf
- .text.cosf     0x08005b6c       0x64 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
-                0x08005b6c                cosf
- .text.sinf     0x08005bd0       0x68 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
-                0x08005bd0                sinf
- .text.finitef  0x08005c38       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_finite.o)
-                0x08005c38                finitef
+                0x08005b08        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\startup_stm32f103xb.o
+                0x08005b08                RTC_Alarm_IRQHandler
+                0x08005b08                EXTI2_IRQHandler
+                0x08005b08                TIM1_CC_IRQHandler
+                0x08005b08                PVD_IRQHandler
+                0x08005b08                EXTI3_IRQHandler
+                0x08005b08                EXTI0_IRQHandler
+                0x08005b08                I2C2_EV_IRQHandler
+                0x08005b08                ADC1_2_IRQHandler
+                0x08005b08                SPI1_IRQHandler
+                0x08005b08                TAMPER_IRQHandler
+                0x08005b08                DMA1_Channel4_IRQHandler
+                0x08005b08                USART3_IRQHandler
+                0x08005b08                RTC_IRQHandler
+                0x08005b08                DMA1_Channel7_IRQHandler
+                0x08005b08                CAN1_RX1_IRQHandler
+                0x08005b08                TIM4_IRQHandler
+                0x08005b08                I2C1_EV_IRQHandler
+                0x08005b08                TIM3_IRQHandler
+                0x08005b08                RCC_IRQHandler
+                0x08005b08                TIM1_TRG_COM_IRQHandler
+                0x08005b08                DMA1_Channel1_IRQHandler
+                0x08005b08                Default_Handler
+                0x08005b08                EXTI15_10_IRQHandler
+                0x08005b08                EXTI9_5_IRQHandler
+                0x08005b08                SPI2_IRQHandler
+                0x08005b08                DMA1_Channel5_IRQHandler
+                0x08005b08                EXTI4_IRQHandler
+                0x08005b08                USB_HP_CAN1_TX_IRQHandler
+                0x08005b08                DMA1_Channel3_IRQHandler
+                0x08005b08                TIM1_UP_IRQHandler
+                0x08005b08                WWDG_IRQHandler
+                0x08005b08                TIM2_IRQHandler
+                0x08005b08                TIM1_BRK_IRQHandler
+                0x08005b08                EXTI1_IRQHandler
+                0x08005b08                USART2_IRQHandler
+                0x08005b08                I2C2_ER_IRQHandler
+                0x08005b08                DMA1_Channel2_IRQHandler
+                0x08005b08                CAN1_SCE_IRQHandler
+                0x08005b08                FLASH_IRQHandler
+                0x08005b08                I2C1_ER_IRQHandler
+                0x08005b08                USBWakeUp_IRQHandler
+ *fill*         0x08005b0a        0x2 
+ .text.atan2f   0x08005b0c        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-wf_atan2.o)
+                0x08005b0c                atan2f
+ .text.expf     0x08005b10       0x50 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-wf_exp.o)
+                0x08005b10                expf
+ .text.sqrtf    0x08005b60       0x3c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-wf_sqrt.o)
+                0x08005b60                sqrtf
+ .text.cosf     0x08005b9c       0x64 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+                0x08005b9c                cosf
+ .text.sinf     0x08005c00       0x68 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+                0x08005c00                sinf
+ .text.finitef  0x08005c68       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_finite.o)
+                0x08005c68                finitef
  .text.__ieee754_sqrtf
-                0x08005c48       0xe4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_sqrt.o)
-                0x08005c48                __ieee754_sqrtf
+                0x08005c78       0xe4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_sqrt.o)
+                0x08005c78                __ieee754_sqrtf
  .text.__kernel_cosf
-                0x08005d2c      0x194 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
-                0x08005d2c                __kernel_cosf
+                0x08005d5c      0x194 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+                0x08005d5c                __kernel_cosf
  .text.__kernel_sinf
-                0x08005ec0       0xf4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
-                0x08005ec0                __kernel_sinf
+                0x08005ef0       0xf4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+                0x08005ef0                __kernel_sinf
  .text.__ieee754_atan2f
-                0x08005fb4      0x120 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_atan2.o)
-                0x08005fb4                __ieee754_atan2f
+                0x08005fe4      0x120 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_atan2.o)
+                0x08005fe4                __ieee754_atan2f
  .text.__ieee754_expf
-                0x080060d4      0x254 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
-                0x080060d4                __ieee754_expf
+                0x08006104      0x254 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
+                0x08006104                __ieee754_expf
  .text.__ieee754_rem_pio2f
-                0x08006328      0x320 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
-                0x08006328                __ieee754_rem_pio2f
- .text.atanf    0x08006648      0x230 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_atan.o)
-                0x08006648                atanf
- .text.fabsf    0x08006878        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
-                0x08006878                fabsf
+                0x08006358      0x320 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+                0x08006358                __ieee754_rem_pio2f
+ .text.atanf    0x08006678      0x230 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_atan.o)
+                0x08006678                atanf
+ .text.fabsf    0x080068a8        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+                0x080068a8                fabsf
  .text.with_errnof
-                0x08006880       0x18 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
- .text.xflowf   0x08006898       0x28 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
+                0x080068b0       0x18 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
+ .text.xflowf   0x080068c8       0x28 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
  .text.__math_uflowf
-                0x080068c0        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
-                0x080068c0                __math_uflowf
+                0x080068f0        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
+                0x080068f0                __math_uflowf
  .text.__math_oflowf
-                0x080068c8        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
-                0x080068c8                __math_oflowf
+                0x080068f8        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-math_errf.o)
+                0x080068f8                __math_oflowf
  .text.__kernel_rem_pio2f
-                0x080068d0      0x75c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
-                0x080068d0                __kernel_rem_pio2f
- .text.scalbnf  0x0800702c       0xb4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
-                0x0800702c                scalbnf
- .text.floorf   0x080070e0       0xa4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
-                0x080070e0                floorf
+                0x08006900      0x75c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+                0x08006900                __kernel_rem_pio2f
+ .text.scalbnf  0x0800705c       0xb4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+                0x0800705c                scalbnf
+ .text.floorf   0x08007110       0xa4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+                0x08007110                floorf
  .text.snprintf
-                0x08007184       0x64 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-snprintf.o)
-                0x08007184                sniprintf
-                0x08007184                snprintf
- .text.memset   0x080071e8       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
-                0x080071e8                memset
- .text.strncpy  0x080071f8       0x26 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-strncpy.o)
-                0x080071f8                strncpy
- *fill*         0x0800721e        0x2 
- .text.__errno  0x08007220        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
-                0x08007220                __errno
+                0x080071b4       0x64 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-snprintf.o)
+                0x080071b4                sniprintf
+                0x080071b4                snprintf
+ .text.memset   0x08007218       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x08007218                memset
+ .text.strncpy  0x08007228       0x26 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-strncpy.o)
+                0x08007228                strncpy
+ *fill*         0x0800724e        0x2 
+ .text.__errno  0x08007250        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+                0x08007250                __errno
  .text.__libc_init_array
-                0x0800722c       0x48 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
-                0x0800722c                __libc_init_array
+                0x0800725c       0x48 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                0x0800725c                __libc_init_array
  .text.__retarget_lock_acquire_recursive
-                0x08007274        0x2 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
-                0x08007274                __retarget_lock_acquire_recursive
+                0x080072a4        0x2 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                0x080072a4                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x08007276        0x2 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
-                0x08007276                __retarget_lock_release_recursive
- .text._free_r  0x08007278       0x94 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
-                0x08007278                _free_r
+                0x080072a6        0x2 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                0x080072a6                __retarget_lock_release_recursive
+ .text._free_r  0x080072a8       0x94 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+                0x080072a8                _free_r
  .text.sbrk_aligned
-                0x0800730c       0x44 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                0x0800733c       0x44 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
  .text._malloc_r
-                0x08007350       0xf8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
-                0x08007350                _malloc_r
+                0x08007380       0xf8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                0x08007380                _malloc_r
  .text.__malloc_lock
-                0x08007448        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
-                0x08007448                __malloc_lock
+                0x08007478        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+                0x08007478                __malloc_lock
  .text.__malloc_unlock
-                0x08007454        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
-                0x08007454                __malloc_unlock
+                0x08007484        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+                0x08007484                __malloc_unlock
  .text.__ssputs_r
-                0x08007460       0xc0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-svfprintf.o)
-                0x08007460                __ssputs_r
+                0x08007490       0xc0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-svfprintf.o)
+                0x08007490                __ssputs_r
  .text._svfprintf_r
-                0x08007520      0x1f0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-svfprintf.o)
-                0x08007520                _svfiprintf_r
-                0x08007520                _svfprintf_r
+                0x08007550      0x1f0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-svfprintf.o)
+                0x08007550                _svfiprintf_r
+                0x08007550                _svfprintf_r
  .text._printf_common
-                0x08007710       0xea E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x08007710                _printf_common
- *fill*         0x080077fa        0x2 
+                0x08007740       0xea E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x08007740                _printf_common
+ *fill*         0x0800782a        0x2 
  .text._printf_i
-                0x080077fc      0x254 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
-                0x080077fc                _printf_i
- .text.memmove  0x08007a50       0x32 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
-                0x08007a50                memmove
- *fill*         0x08007a82        0x2 
- .text._sbrk_r  0x08007a84       0x20 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
-                0x08007a84                _sbrk_r
- .text.memchr   0x08007aa4       0x1c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
-                0x08007aa4                memchr
- .text.memcpy   0x08007ac0       0x1c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
-                0x08007ac0                memcpy
+                0x0800782c      0x254 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0800782c                _printf_i
+ .text.memmove  0x08007a80       0x32 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+                0x08007a80                memmove
+ *fill*         0x08007ab2        0x2 
+ .text._sbrk_r  0x08007ab4       0x20 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+                0x08007ab4                _sbrk_r
+ .text.memchr   0x08007ad4       0x1c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+                0x08007ad4                memchr
+ .text.memcpy   0x08007af0       0x1c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+                0x08007af0                memcpy
  .text._realloc_r
-                0x08007adc       0x5c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
-                0x08007adc                _realloc_r
+                0x08007b0c       0x5c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+                0x08007b0c                _realloc_r
  .text._malloc_usable_size_r
-                0x08007b38       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
-                0x08007b38                _malloc_usable_size_r
- .text._sbrk    0x08007b48       0x1c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
-                0x08007b48                _sbrk
+                0x08007b68       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+                0x08007b68                _malloc_usable_size_r
+ .text._sbrk    0x08007b78       0x1c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+                0x08007b78                _sbrk
  *(.glue_7)
- .glue_7        0x08007b64        0x0 linker stubs
+ .glue_7        0x08007b94        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08007b64        0x0 linker stubs
+ .glue_7t       0x08007b94        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08007b64        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+ .eh_frame      0x08007b94        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.init)
- .init          0x08007b64        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
-                0x08007b64                _init
- .init          0x08007b68        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
+ .init          0x08007b94        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
+                0x08007b94                _init
+ .init          0x08007b98        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
  *(.fini)
- .fini          0x08007b70        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
-                0x08007b70                _fini
- .fini          0x08007b74        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
-                0x08007b7c                        . = ALIGN (0x4)
-                0x08007b7c                        _etext = .
+ .fini          0x08007ba0        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
+                0x08007ba0                _fini
+ .fini          0x08007ba4        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
+                0x08007bac                        . = ALIGN (0x4)
+                0x08007bac                        _etext = .
 
-.vfp11_veneer   0x08007b7c        0x0
- .vfp11_veneer  0x08007b7c        0x0 linker stubs
+.vfp11_veneer   0x08007bac        0x0
+ .vfp11_veneer  0x08007bac        0x0 linker stubs
 
-.v4_bx          0x08007b7c        0x0
- .v4_bx         0x08007b7c        0x0 linker stubs
+.v4_bx          0x08007bac        0x0
+ .v4_bx         0x08007bac        0x0 linker stubs
 
-.iplt           0x08007b7c        0x0
- .iplt          0x08007b7c        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+.iplt           0x08007bac        0x0
+ .iplt          0x08007bac        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.rodata         0x08007b7c      0x7f4
-                0x08007b7c                        . = ALIGN (0x4)
+.rodata         0x08007bac      0x7f4
+                0x08007bac                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
- .rodata.dy.1   0x08007b7c       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .rodata.dx.2   0x08007b9c       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .rodata.dy.2   0x08007bac       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .rodata.dx.3   0x08007bcc       0x20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .rodata.heart_glow
-                0x08007bbc       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .rodata.heart_scale_q
                 0x08007bec       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .rodata.heart_scale_q
+                0x08007c1c       0x30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .rodata.heart_ring_phase_adj
-                0x08007c1c       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+                0x08007c4c       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .rodata.CLI_ShowCurrent.str1.1
-                0x08007c40      0x2c0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08007c70      0x2c0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
                                   0xa (size before relaxing)
  .rodata.CLI_PrintHelp.str1.1
-                0x08007f00        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08007f30        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
                                 0x157 (size before relaxing)
  .rodata.main.str1.1
-                0x08007f00        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08007f30        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
                                  0x43 (size before relaxing)
  .rodata.str1.1
-                0x08007f00        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08007f30        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
                                  0x93 (size before relaxing)
  .rodata.s_effect_names
-                0x08007f00       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x08007f30       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
  .rodata.USBD_VCP_ProductStrDescriptor.str1.1
-                0x08007f1c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08007f4c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
                                  0x22 (size before relaxing)
  .rodata.USBD_VCP_ManufacturerStrDescriptor.str1.1
-                0x08007f1c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08007f4c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
                                  0x12 (size before relaxing)
  .rodata.USBD_VCP_ConfigStrDescriptor.str1.1
-                0x08007f1c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08007f4c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
                                  0x12 (size before relaxing)
  .rodata.USBD_VCP_InterfaceStrDescriptor.str1.1
-                0x08007f1c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x08007f4c        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
                                  0x15 (size before relaxing)
  .rodata.aPredivFactorTable.0
-                0x08007f1c        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x08007f4c        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
  .rodata.aPLLMULFactorTable.1
-                0x08007f1e       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x08007f4e       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
  .rodata.APBPrescTable
-                0x08007f2e        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
-                0x08007f2e                APBPrescTable
+                0x08007f5e        0x8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+                0x08007f5e                APBPrescTable
  .rodata.AHBPrescTable
-                0x08007f36       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
-                0x08007f36                AHBPrescTable
- *fill*         0x08007f46        0x2 
- .rodata.tiny   0x08007f48        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_sqrt.o)
- .rodata.one    0x08007f4c        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_sqrt.o)
+                0x08007f66       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+                0x08007f66                AHBPrescTable
+ *fill*         0x08007f76        0x2 
+ .rodata.tiny   0x08007f78        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_sqrt.o)
+ .rodata.one    0x08007f7c        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_sqrt.o)
  .rodata.CSWTCH.7
-                0x08007f50        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_atan2.o)
+                0x08007f80        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_atan2.o)
  .rodata.CSWTCH.6
-                0x08007f5c        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_atan2.o)
- .rodata.ln2LO  0x08007f68        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
- .rodata.ln2HI  0x08007f70        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
- .rodata.halF   0x08007f78        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
+                0x08007f8c        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_atan2.o)
+ .rodata.ln2LO  0x08007f98        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
+ .rodata.ln2HI  0x08007fa0        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
+ .rodata.halF   0x08007fa8        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_exp.o)
  .rodata.npio2_hw
-                0x08007f80       0x80 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+                0x08007fb0       0x80 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
  .rodata.two_over_pi
-                0x08008000      0x318 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+                0x08008030      0x318 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
  .rodata.atanlo
-                0x08008318       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_atan.o)
+                0x08008348       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_atan.o)
  .rodata.atanhi
-                0x08008328       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_atan.o)
- .rodata.PIo2   0x08008338       0x2c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+                0x08008358       0x10 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_atan.o)
+ .rodata.PIo2   0x08008368       0x2c E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
  .rodata.init_jk
-                0x08008364        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+                0x08008394        0xc E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
  .rodata._svfprintf_r.str1.1
-                0x08008370        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-svfprintf.o)
+                0x080083a0        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-svfprintf.o)
                                  0x11 (size before relaxing)
  .rodata._printf_i.str1.1
-                0x08008370        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x080083a0        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
                                  0x22 (size before relaxing)
-                0x08008370                        . = ALIGN (0x4)
+                0x080083a0                        . = ALIGN (0x4)
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
 
-.ARM            0x08008370        0x8
-                0x08008370                        __exidx_start = .
+.ARM            0x080083a0        0x8
+                0x080083a0                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x08008370        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-strcmp.o)
- .ARM.exidx     0x08008378        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
+ .ARM.exidx     0x080083a0        0x8 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-strcmp.o)
+ .ARM.exidx     0x080083a8        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-strlen.o)
                                   0x8 (size before relaxing)
-                0x08008378                        __exidx_end = .
+                0x080083a8                        __exidx_end = .
 
-.rel.dyn        0x08008378        0x0
- .rel.iplt      0x08008378        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+.rel.dyn        0x080083a8        0x0
+ .rel.iplt      0x080083a8        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.preinit_array  0x08008378        0x0
-                0x08008378                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x080083a8        0x0
+                0x080083a8                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08008378                        PROVIDE (__preinit_array_end = .)
+                0x080083a8                        PROVIDE (__preinit_array_end = .)
 
-.init_array     0x08008378        0x4
-                0x08008378                        PROVIDE (__init_array_start = .)
+.init_array     0x080083a8        0x4
+                0x080083a8                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08008378        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
-                0x0800837c                        PROVIDE (__init_array_end = .)
+ .init_array    0x080083a8        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x080083ac                        PROVIDE (__init_array_end = .)
 
-.fini_array     0x0800837c        0x4
+.fini_array     0x080083ac        0x4
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x0800837c        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+ .fini_array    0x080083ac        0x4 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08008380                        _sidata = LOADADDR (.data)
+                0x080083b0                        _sidata = LOADADDR (.data)
 
-.data           0x20000000      0x1d8 load address 0x08008380
+.data           0x20000000      0x1d8 load address 0x080083b0
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
  *(.data*)
- .data.j.5      0x20000000        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .data.j.8      0x20000001        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .data.j.6      0x20000000        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .data.j.9      0x20000001        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  *fill*         0x20000002        0x2 
  .data.USBD_CDC_fops
                 0x20000004       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
@@ -10655,16 +10655,16 @@ LOAD E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../
                 0x200001d8                        _edata = .
 
 .tm_clone_table
-                0x200001d8        0x0 load address 0x08008558
+                0x200001d8        0x0 load address 0x08008588
  .tm_clone_table
                 0x200001d8        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  .tm_clone_table
                 0x200001d8        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtend.o
 
-.igot.plt       0x200001d8        0x0 load address 0x08008558
+.igot.plt       0x200001d8        0x0 load address 0x08008588
  .igot.plt      0x200001d8        0x0 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.bss            0x200001d8     0x3e78 load address 0x08008558
+.bss            0x200001d8     0x3e78 load address 0x08008588
                 0x200001d8                        . = ALIGN (0x4)
                 0x200001d8                        _sbss = .
                 0x200001d8                        __bss_start__ = _sbss
@@ -10674,14 +10674,17 @@ LOAD E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../
                 0x200001d8        0x1 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  *fill*         0x200001d9        0x3 
  .bss.object.0  0x200001dc       0x18 E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
- .bss.step.0    0x200001f4        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .bss.step.3    0x200001f5        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .bss.j.4       0x200001f6        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .bss.j.6       0x200001f8        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .bss.sw_step.0
+                0x200001f4        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .bss.step.1    0x200001f5        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .bss.step.4    0x200001f6        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ *fill*         0x200001f7        0x1 
+ .bss.j.5       0x200001f8        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .bss.j.7       0x200001fa        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .bss.j.8       0x200001fc        0x2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .bss.s_heart_geom_ready
-                0x200001fc        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- *fill*         0x200001fd        0x3 
+                0x200001fe        0x1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ *fill*         0x200001ff        0x1 
  .bss.s_heart_y
                 0x20000200      0x364 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .bss.s_heart_x
@@ -10775,7 +10778,7 @@ LOAD E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../
                 0x20004050                        __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x20004050      0x600 load address 0x08008558
+                0x20004050      0x600 load address 0x08008588
                 0x20004050                        . = ALIGN (0x8)
                 0x20004050                        PROVIDE (end = .)
                 [!provide]                        PROVIDE (_end = .)
@@ -10790,36 +10793,36 @@ LOAD E:/tools/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../
 OUTPUT(E:\workspace\Develop-Coding\STM32F103_WS2812\build\ws2812_controller.elf elf32-littlearm)
 LOAD linker stubs
 
-.debug_info     0x00000000    0x1c72a
- .debug_info    0x00000000     0x12c5 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_info    0x000012c5      0x51e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
- .debug_info    0x000017e3     0x1b19 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_info    0x000032fc      0x2e6 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
- .debug_info    0x000035e2      0xf06 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
- .debug_info    0x000044e8      0xb76 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
- .debug_info    0x0000505e      0xaa3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
- .debug_info    0x00005b01      0xa10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
- .debug_info    0x00006511     0x195d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
- .debug_info    0x00007e6e      0x577 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
- .debug_info    0x000083e5      0x948 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
- .debug_info    0x00008d2d      0x7dc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
- .debug_info    0x00009509      0xcdc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
- .debug_info    0x0000a1e5      0x7e8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
- .debug_info    0x0000a9cd      0x671 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
- .debug_info    0x0000b03e      0xb86 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
- .debug_info    0x0000bbc4      0x612 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
- .debug_info    0x0000c1d6     0x2267 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
- .debug_info    0x0000e43d      0x6c8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
- .debug_info    0x0000eb05      0xa0f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
- .debug_info    0x0000f514      0x420 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
- .debug_info    0x0000f934     0x3f39 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
- .debug_info    0x0001386d     0x3d20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
- .debug_info    0x0001758d     0x1950 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
- .debug_info    0x00018edd      0xdc2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
- .debug_info    0x00019c9f      0xd57 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
- .debug_info    0x0001a9f6      0x838 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
- .debug_info    0x0001b22e     0x12cb E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
- .debug_info    0x0001c4f9      0x231 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+.debug_info     0x00000000    0x1c761
+ .debug_info    0x00000000     0x12fc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_info    0x000012fc      0x51e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+ .debug_info    0x0000181a     0x1b19 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_info    0x00003333      0x2e6 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
+ .debug_info    0x00003619      0xf06 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+ .debug_info    0x0000451f      0xb76 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+ .debug_info    0x00005095      0xaa3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_info    0x00005b38      0xa10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+ .debug_info    0x00006548     0x195d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+ .debug_info    0x00007ea5      0x577 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+ .debug_info    0x0000841c      0x948 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+ .debug_info    0x00008d64      0x7dc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+ .debug_info    0x00009540      0xcdc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+ .debug_info    0x0000a21c      0x7e8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+ .debug_info    0x0000aa04      0x671 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+ .debug_info    0x0000b075      0xb86 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
+ .debug_info    0x0000bbfb      0x612 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+ .debug_info    0x0000c20d     0x2267 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+ .debug_info    0x0000e474      0x6c8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
+ .debug_info    0x0000eb3c      0xa0f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+ .debug_info    0x0000f54b      0x420 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
+ .debug_info    0x0000f96b     0x3f39 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+ .debug_info    0x000138a4     0x3d20 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+ .debug_info    0x000175c4     0x1950 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+ .debug_info    0x00018f14      0xdc2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+ .debug_info    0x00019cd6      0xd57 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+ .debug_info    0x0001aa2d      0x838 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+ .debug_info    0x0001b265     0x12cb E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+ .debug_info    0x0001c530      0x231 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
 
 .debug_abbrev   0x00000000     0x4f20
  .debug_abbrev  0x00000000      0x377 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
@@ -10853,59 +10856,59 @@ LOAD linker stubs
  .debug_abbrev  0x00004ddb      0x145 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
 
 .debug_loclists
-                0x00000000     0xbdd9
+                0x00000000     0xbe1e
  .debug_loclists
-                0x00000000      0xa56 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+                0x00000000      0xa9b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
  .debug_loclists
-                0x00000a56      0x19b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+                0x00000a9b      0x19b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
  .debug_loclists
-                0x00000bf1       0x51 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
+                0x00000c36       0x51 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
  .debug_loclists
-                0x00000c42       0xab E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+                0x00000c87       0xab E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
  .debug_loclists
-                0x00000ced      0x2e7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+                0x00000d32      0x2e7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
  .debug_loclists
-                0x00000fd4      0x5d8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+                0x00001019      0x5d8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
  .debug_loclists
-                0x000015ac      0x1f4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+                0x000015f1      0x1f4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
  .debug_loclists
-                0x000017a0      0x1ff E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+                0x000017e5      0x1ff E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
  .debug_loclists
-                0x0000199f       0xd5 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+                0x000019e4       0xd5 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
  .debug_loclists
-                0x00001a74      0x409 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+                0x00001ab9      0x409 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
  .debug_loclists
-                0x00001e7d      0x499 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+                0x00001ec2      0x499 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
  .debug_loclists
-                0x00002316      0x258 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+                0x0000235b      0x258 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
  .debug_loclists
-                0x0000256e      0x556 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
+                0x000025b3      0x556 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
  .debug_loclists
-                0x00002ac4      0x2a9 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+                0x00002b09      0x2a9 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
  .debug_loclists
-                0x00002d6d     0x1280 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+                0x00002db2     0x1280 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
  .debug_loclists
-                0x00003fed      0x2b0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
+                0x00004032      0x2b0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
  .debug_loclists
-                0x0000429d      0x414 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+                0x000042e2      0x414 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
  .debug_loclists
-                0x000046b1      0x243 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
+                0x000046f6      0x243 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
  .debug_loclists
-                0x000048f4     0x2b02 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+                0x00004939     0x2b02 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
  .debug_loclists
-                0x000073f6     0x242a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+                0x0000743b     0x242a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
  .debug_loclists
-                0x00009820     0x11da E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+                0x00009865     0x11da E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
  .debug_loclists
-                0x0000a9fa      0x573 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+                0x0000aa3f      0x573 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
  .debug_loclists
-                0x0000af6d      0x712 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+                0x0000afb2      0x712 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
  .debug_loclists
-                0x0000b67f      0x214 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+                0x0000b6c4      0x214 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
  .debug_loclists
-                0x0000b893      0x4a7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+                0x0000b8d8      0x4a7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
  .debug_loclists
-                0x0000bd3a       0x9f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+                0x0000bd7f       0x9f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
 
 .debug_aranges  0x00000000     0x11a8
  .debug_aranges
@@ -11028,214 +11031,214 @@ LOAD linker stubs
  .debug_rnglists
                 0x00001431       0x19 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
 
-.debug_macro    0x00000000    0x1e7bf
- .debug_macro   0x00000000      0x41c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0000041c      0xade E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00000efa       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00000f1c       0x8e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00000faa       0x6d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00001017      0x103 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0000111a       0x6a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00001184      0x1d0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00001354      0x2cd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00001621       0x2e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0000164f       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00001671       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0000168d       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000016af       0xbd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0000176c      0xd23 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0000248f     0xe09e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001052d       0x6d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001059a     0x34a2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00013a3c      0x190 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00013bcc       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00013c28      0x5bc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000141e4      0x289 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001446d      0x1cb E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00014638      0x114 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001474c      0x1b2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000148fe       0x27 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00014925      0x136 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00014a5b      0x1bc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00014c17       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00014c4b       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00014c87      0x408 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001508f       0x57 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000150e6      0x46a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00015550      0x1b5 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00015705       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00015727       0x87 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000157ae      0x240 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000159ee      0x287 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00015c75       0x78 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00015ced      0x140 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00015e2d      0x1ef E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001601c       0xeb E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00016107      0x217 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001631e      0x8ed E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00016c0b      0x28e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00016e99      0x217 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000170b0      0x1a7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017257      0x2cd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017524       0x8d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000175b1       0xb7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017668      0x242 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000178aa       0x83 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001792d       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001794f       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x0001795f       0x3a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017999       0x7b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017a14       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017a38       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017a74       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017aa8      0x364 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017e0c       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017e22       0x4a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017e6c       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017ea0       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017eb0       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00017f08      0x1e5 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x000180ed      0x19b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_macro   0x00018288      0x2f3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
- .debug_macro   0x0001857b       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
- .debug_macro   0x000185af      0x48b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018a3a       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018a4a       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018a86       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018aa2       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018ab2       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018ace       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018ae4      0x170 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018c54       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018c7c       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018c8c       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018ca2       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018cb8       0x29 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018ce1       0x52 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018d33      0x1c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018ef5       0x8f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_macro   0x00018f84      0x2e7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
- .debug_macro   0x0001926b      0x2d1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
- .debug_macro   0x0001953c      0x2e4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
- .debug_macro   0x00019820      0x473 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
- .debug_macro   0x00019c93       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
- .debug_macro   0x00019ca9       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
- .debug_macro   0x00019cbf       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
- .debug_macro   0x00019cd5       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
- .debug_macro   0x00019cf7      0x46e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
- .debug_macro   0x0001a165      0x450 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
- .debug_macro   0x0001a5b5      0x1c8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
- .debug_macro   0x0001a77d      0x467 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
- .debug_macro   0x0001abe4       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
- .debug_macro   0x0001ac00      0x391 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
- .debug_macro   0x0001af91      0x2e6 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
- .debug_macro   0x0001b277      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
- .debug_macro   0x0001b539      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
- .debug_macro   0x0001b7fb      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
- .debug_macro   0x0001babd      0x2d4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
- .debug_macro   0x0001bd91      0x32d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
- .debug_macro   0x0001c0be      0x2ce E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
- .debug_macro   0x0001c38c      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
- .debug_macro   0x0001c64e      0x2d4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
- .debug_macro   0x0001c922      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
- .debug_macro   0x0001cbe4      0x2c3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
- .debug_macro   0x0001cea7      0x2c3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
- .debug_macro   0x0001d16a      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
- .debug_macro   0x0001d42c      0x42a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
- .debug_macro   0x0001d856      0x434 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
- .debug_macro   0x0001dc8a      0x430 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
- .debug_macro   0x0001e0ba      0x443 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
- .debug_macro   0x0001e4fd      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+.debug_macro    0x00000000    0x1e7e9
+ .debug_macro   0x00000000      0x446 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00000446      0xade E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00000f24       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00000f46       0x8e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00000fd4       0x6d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00001041      0x103 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00001144       0x6a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000011ae      0x1d0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0000137e      0x2cd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0000164b       0x2e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00001679       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0000169b       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000016b7       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000016d9       0xbd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00001796      0xd23 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000024b9     0xe09e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00010557       0x6d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000105c4     0x34a2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00013a66      0x190 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00013bf6       0x5c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00013c52      0x5bc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0001420e      0x289 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014497      0x1cb E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014662      0x114 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014776      0x1b2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014928       0x27 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0001494f      0x136 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014a85      0x1bc E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014c41       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014c75       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00014cb1      0x408 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000150b9       0x57 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00015110      0x46a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0001557a      0x1b5 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0001572f       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00015751       0x87 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000157d8      0x240 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00015a18      0x287 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00015c9f       0x78 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00015d17      0x140 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00015e57      0x1ef E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00016046       0xeb E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00016131      0x217 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00016348      0x8ed E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00016c35      0x28e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00016ec3      0x217 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000170da      0x1a7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017281      0x2cd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x0001754e       0x8d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000175db       0xb7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017692      0x242 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000178d4       0x83 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017957       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017979       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017989       0x3a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000179c3       0x7b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017a3e       0x24 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017a62       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017a9e       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017ad2      0x364 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017e36       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017e4c       0x4a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017e96       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017eca       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017eda       0x58 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00017f32      0x1e5 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x00018117      0x19b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_macro   0x000182b2      0x2f3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+ .debug_macro   0x000185a5       0x34 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+ .debug_macro   0x000185d9      0x48b E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018a64       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018a74       0x3c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018ab0       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018acc       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018adc       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018af8       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018b0e      0x170 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018c7e       0x28 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018ca6       0x10 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018cb6       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018ccc       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018ce2       0x29 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018d0b       0x52 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018d5d      0x1c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018f1f       0x8f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_macro   0x00018fae      0x2e7 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
+ .debug_macro   0x00019295      0x2d1 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+ .debug_macro   0x00019566      0x2e4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+ .debug_macro   0x0001984a      0x473 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_macro   0x00019cbd       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_macro   0x00019cd3       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_macro   0x00019ce9       0x16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_macro   0x00019cff       0x22 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_macro   0x00019d21      0x46e E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+ .debug_macro   0x0001a18f      0x450 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+ .debug_macro   0x0001a5df      0x1c8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+ .debug_macro   0x0001a7a7      0x467 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+ .debug_macro   0x0001ac0e       0x1c E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+ .debug_macro   0x0001ac2a      0x391 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+ .debug_macro   0x0001afbb      0x2e6 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+ .debug_macro   0x0001b2a1      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+ .debug_macro   0x0001b563      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+ .debug_macro   0x0001b825      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+ .debug_macro   0x0001bae7      0x2d4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
+ .debug_macro   0x0001bdbb      0x32d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+ .debug_macro   0x0001c0e8      0x2ce E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+ .debug_macro   0x0001c3b6      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
+ .debug_macro   0x0001c678      0x2d4 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+ .debug_macro   0x0001c94c      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
+ .debug_macro   0x0001cc0e      0x2c3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+ .debug_macro   0x0001ced1      0x2c3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+ .debug_macro   0x0001d194      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+ .debug_macro   0x0001d456      0x42a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+ .debug_macro   0x0001d880      0x434 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+ .debug_macro   0x0001dcb4      0x430 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+ .debug_macro   0x0001e0e4      0x443 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+ .debug_macro   0x0001e527      0x2c2 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
 
-.debug_line     0x00000000    0x1e617
- .debug_line    0x00000000     0x110d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
- .debug_line    0x0000110d      0xa16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
- .debug_line    0x00001b23     0x1034 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
- .debug_line    0x00002b57      0x882 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
- .debug_line    0x000033d9      0x998 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
- .debug_line    0x00003d71      0x8f3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
- .debug_line    0x00004664      0xa14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
- .debug_line    0x00005078      0xbdf E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
- .debug_line    0x00005c57      0xd75 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
- .debug_line    0x000069cc      0xac8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
- .debug_line    0x00007494      0xa33 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
- .debug_line    0x00007ec7      0xb05 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
- .debug_line    0x000089cc      0xcbd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
- .debug_line    0x00009689     0x1097 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
- .debug_line    0x0000a720      0xd19 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
- .debug_line    0x0000b439      0xecf E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
- .debug_line    0x0000c308      0xb7f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
- .debug_line    0x0000ce87     0x1c9d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
- .debug_line    0x0000eb24      0x869 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
- .debug_line    0x0000f38d     0x1235 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
- .debug_line    0x000105c2      0xa89 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
- .debug_line    0x0001104b     0x4372 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
- .debug_line    0x000153bd     0x3945 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
- .debug_line    0x00018d02     0x1a9d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
- .debug_line    0x0001a79f      0xe1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
- .debug_line    0x0001b5b9      0xf75 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
- .debug_line    0x0001c52e      0xa30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
- .debug_line    0x0001cf5e      0xe40 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
- .debug_line    0x0001dd9e      0x879 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+.debug_line     0x00000000    0x1e63b
+ .debug_line    0x00000000     0x1131 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+ .debug_line    0x00001131      0xa16 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+ .debug_line    0x00001b47     0x1034 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_line    0x00002b7b      0x882 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
+ .debug_line    0x000033fd      0x998 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+ .debug_line    0x00003d95      0x8f3 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+ .debug_line    0x00004688      0xa14 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_line    0x0000509c      0xbdf E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+ .debug_line    0x00005c7b      0xd75 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+ .debug_line    0x000069f0      0xac8 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+ .debug_line    0x000074b8      0xa33 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+ .debug_line    0x00007eeb      0xb05 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+ .debug_line    0x000089f0      0xcbd E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+ .debug_line    0x000096ad     0x1097 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+ .debug_line    0x0000a744      0xd19 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+ .debug_line    0x0000b45d      0xecf E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
+ .debug_line    0x0000c32c      0xb7f E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+ .debug_line    0x0000ceab     0x1c9d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+ .debug_line    0x0000eb48      0x869 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
+ .debug_line    0x0000f3b1     0x1235 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+ .debug_line    0x000105e6      0xa89 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
+ .debug_line    0x0001106f     0x4372 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+ .debug_line    0x000153e1     0x3945 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+ .debug_line    0x00018d26     0x1a9d E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+ .debug_line    0x0001a7c3      0xe1a E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+ .debug_line    0x0001b5dd      0xf75 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+ .debug_line    0x0001c552      0xa30 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+ .debug_line    0x0001cf82      0xe40 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+ .debug_line    0x0001ddc2      0x879 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
 
-.debug_str      0x00000000    0xa08da
- .debug_str     0x00000000    0xa08da E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
-                              0x99f66 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
+.debug_str      0x00000000    0xa0961
+ .debug_str     0x00000000    0xa0961 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\effects.o
+                              0x99ff8 (size before relaxing)
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\key.o
                               0x96910 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\main.o
                               0x9b7db (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\menu_store.o
                               0x9685e (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_msp.o
                               0x9732e (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_it.o
                               0x97023 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usb_device.o
                               0x9adf9 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc_if.o
                               0x9ad84 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_conf.o
                               0x9b6a8 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_desc.o
                               0x9a78e (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\ws2812.o
                               0x998bb (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal.o
                               0x96e9b (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_cortex.o
                               0x96de7 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_dma.o
                               0x96b11 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash.o
                               0x96a43 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_flash_ex.o
                               0x96bf1 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_gpio.o
                               0x96aee (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd.o
                               0x97085 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_pcd_ex.o
                               0x96be7 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc.o
                               0x96b97 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_rcc_ex.o
                               0x968e7 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_tim.o
                               0x97b99 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_hal_uart.o
                               0x97208 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\stm32f1xx_ll_usb.o
                               0x96c39 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_core.o
                               0x9a9f4 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ctlreq.o
                               0x9a926 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_ioreq.o
                               0x9a83b (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\usbd_cdc.o
                               0x9b0c4 (size before relaxing)
- .debug_str     0x000a08da        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
+ .debug_str     0x000a0961        0x0 E:\workspace\Develop-Coding\STM32F103_WS2812\build\obj\system_stm32f1xx.o
                               0x96792 (size before relaxing)
 
 .comment        0x00000000       0x46

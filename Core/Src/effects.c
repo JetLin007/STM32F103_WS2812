@@ -348,23 +348,31 @@ static void WS2812_DIS_6(void)
  *
  * Same verified 217-LED disc geometry as Effect 6. The whole disc is the
  * coin: ring 8 is the bright raised rim, ring 7 a slightly darker rim shade,
- * rings 1..6 the gold field, and a thin polished pale-gold "¥" stamped in
- * the middle (25 LEDs). A warm specular arc sweeps around the outer half
- * while the whole coin breathes gently, like light sliding over metal.
+ * rings 1..6 the gold field, and a bold polished pale-gold "¥" stamped in
+ * the middle (41 LEDs). A soft warm glint drifts slowly around the outer
+ * half while the whole coin breathes gently, like light sliding over metal;
+ * the glint is deliberately dim so the ¥ stays the focal point.
  * Colours pass through the same gamma-2 envelope as M6 to limit current.
  *
  * The ¥ strokes are distance tests against five short segments, fitted in a
- * PC simulation to the discrete ring grid (stroke half-width ~0.072 norm ≈
- * one LED pitch). If a future panel batch is rotated/mirrored, only the
- * shared HEART_PHASE_DEG / mirror flags above need changing.
+ * PC simulation to the discrete ring grid (stroke half-width ~0.088 norm ≈
+ * 1.2 LED pitch). All mark LEDs stay at rr < 0.86 so the rim classification
+ * below never steals them. If a future panel batch is rotated/mirrored, only
+ * the shared HEART_PHASE_DEG / mirror flags above need changing.
  * ========================================================================== */
-#define COIN_STEPS          64u  /* frames per breath/sweep period */
-#define COIN_FRAME_MS       50u  /* 64 * 50 ms = 3.2 s period */
+#define COIN_STEPS          64u  /* frames per breath period */
+#define COIN_SWEEP_STEPS    128u /* frames per glint revolution (slow) */
+#define COIN_FRAME_MS       50u  /* breath 3.2 s, glint 128*50 = 6.4 s */
 #define COIN_R_RIM_OUT      0.99f /* rr >= -> ring 8 bright rim */
 #define COIN_R_RIM_IN       0.86f /* rr >= -> ring 7 inner rim */
-#define COIN_STROKE_HW      0.072f
-#define COIN_BAR_HH         0.055f
-#define COIN_SWEEP_SIGMA    0.16f
+#define COIN_STROKE_HW      0.088f
+#define COIN_BAR_HH         0.068f
+#define COIN_SWEEP_SIGMA    0.13f
+#define COIN_SWEEP_GATE0    0.45f /* along-ray radius where glint fades in */
+#define COIN_SWEEP_GATE_W   0.25f
+#define COIN_SWEEP_ADD_R    42    /* pre-gamma additive glint strength */
+#define COIN_SWEEP_ADD_G    38
+#define COIN_SWEEP_ADD_B    24
 #define COIN_BREATH_CENTER  177.0f
 #define COIN_BREATH_AMP     28.0f  /* glow 149..205 of 255 */
 
@@ -393,32 +401,34 @@ static float coin_seg_dist(float px, float py,
 static uint8_t coin_is_yen(float x, float y)
 {
     /* vertical stem */
-    if (coin_seg_dist(x, y, 0.0f, -0.66f, 0.0f,  0.12f) <= COIN_STROKE_HW) {
+    if (coin_seg_dist(x, y, 0.0f, -0.80f, 0.0f,  0.14f) <= COIN_STROKE_HW) {
         return 1u;
     }
     /* two upper arms of the Y */
-    if (coin_seg_dist(x, y, 0.0f,  0.08f, -0.30f, 0.60f) <= COIN_STROKE_HW) {
+    if (coin_seg_dist(x, y, 0.0f,  0.10f, -0.36f, 0.70f) <= COIN_STROKE_HW) {
         return 1u;
     }
-    if (coin_seg_dist(x, y, 0.0f,  0.08f,  0.30f, 0.60f) <= COIN_STROKE_HW) {
+    if (coin_seg_dist(x, y, 0.0f,  0.10f,  0.36f, 0.70f) <= COIN_STROKE_HW) {
         return 1u;
     }
     /* the two CNY horizontal bars */
-    if (coin_seg_dist(x, y, -0.30f,  0.05f, 0.30f,  0.05f) <= COIN_BAR_HH) {
+    if (coin_seg_dist(x, y, -0.36f,  0.06f, 0.36f,  0.06f) <= COIN_BAR_HH) {
         return 1u;
     }
-    if (coin_seg_dist(x, y, -0.30f, -0.15f, 0.30f, -0.15f) <= COIN_BAR_HH) {
+    if (coin_seg_dist(x, y, -0.36f, -0.16f, 0.36f, -0.16f) <= COIN_BAR_HH) {
         return 1u;
     }
     return 0u;
 }
 
-/* Effect 7: breathing gold coin, pale ¥ mark, rotating warm glint. */
+/* Effect 7: breathing gold coin, bold pale ¥ mark, slow soft glint. */
 static void WS2812_DIS_7(void)
 {
-    static uint8_t step = 0u;
+    static uint8_t step = 0u;        /* breath phase counter */
+    static uint8_t sw_step = 0u;     /* independent slow glint counter */
     const float pi = 3.14159265358979f;
     float phase = (2.0f * pi * (float)step) / (float)COIN_STEPS;
+    float sw_phase = (2.0f * pi * (float)sw_step) / (float)COIN_SWEEP_STEPS;
     uint8_t glow = (uint8_t)(COIN_BREATH_CENTER
                              + COIN_BREATH_AMP * sinf(phase) + 0.5f);
     uint16_t i;
@@ -450,11 +460,12 @@ static void WS2812_DIS_7(void)
         vg = ((int32_t)bg * glow) / 255;
         vb = ((int32_t)bb * glow) / 255;
 
-        /* Rotating specular arc: distance of the LED from the sweep ray,
-         * gated to the outer half so the centre/mark never washes out and
-         * the opposite direction of the line does not light a second arc. */
+        /* Slow soft glint: distance of the LED from the sweep ray, gated to
+         * the outer half so the centre/¥ never washes out and the opposite
+         * direction of the line does not light a second arc. Additive
+         * strengths are intentionally small (tens, pre-gamma). */
         theta = atan2f(x, y);   /* 0 rad = 12 o'clock, positive clockwise */
-        d = theta - phase;
+        d = theta - sw_phase;
         while (d > pi) {
             d -= 2.0f * pi;
         }
@@ -465,7 +476,7 @@ static void WS2812_DIS_7(void)
         perp  = rr * sinf(d);
         band  = expf(-(perp * perp)
                      / (2.0f * COIN_SWEEP_SIGMA * COIN_SWEEP_SIGMA));
-        sm = (along - 0.35f) / 0.25f;
+        sm = (along - COIN_SWEEP_GATE0) / COIN_SWEEP_GATE_W;
         if (sm < 0.0f) {
             sm = 0.0f;
         } else if (sm > 1.0f) {
@@ -473,9 +484,9 @@ static void WS2812_DIS_7(void)
         }
         band *= sm;
 
-        vr += (int32_t)(band * 120.0f);
-        vg += (int32_t)(band * 110.0f);
-        vb += (int32_t)(band *  80.0f);
+        vr += (int32_t)(band * (float)COIN_SWEEP_ADD_R);
+        vg += (int32_t)(band * (float)COIN_SWEEP_ADD_G);
+        vb += (int32_t)(band * (float)COIN_SWEEP_ADD_B);
         if (vr > 255) { vr = 255; }
         if (vg > 255) { vg = 255; }
         if (vb > 255) { vb = 255; }
@@ -493,6 +504,10 @@ static void WS2812_DIS_7(void)
     step++;
     if (step >= COIN_STEPS) {
         step = 0u;
+    }
+    sw_step++;
+    if (sw_step >= COIN_SWEEP_STEPS) {
+        sw_step = 0u;
     }
 }
 
